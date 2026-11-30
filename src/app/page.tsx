@@ -1952,11 +1952,8 @@ export default function Home() {
                   rel="noopener noreferrer"
                   className="block w-full py-4 rounded-xl border border-white/10 bg-white/5 text-center font-semibold text-white hover:bg-white/10 transition-colors mt-auto"
                 >
-                  Install Free
+                  Get Started Free
                 </a>
-                <p className="mt-3 text-center text-xs text-slate-500">
-                  No credit card required
-                </p>
               </StaggerItem>
 
               {/* PRO plan */}
@@ -2063,8 +2060,6 @@ export default function Home() {
                   })}
                 </ul>
 
-                {/* PRO is bought inside the extension: the checkout is tied to
-                    the buyer's ChatGPT account, so it has to start there. */}
                 <a
                   href={
                     installUrl ||
@@ -2074,19 +2069,8 @@ export default function Home() {
                   rel="noopener noreferrer"
                   className="block w-full py-4 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 text-center font-bold text-white hover:shadow-lg hover:shadow-cyan-500/25 transition-all hover:scale-[1.02] mt-auto"
                 >
-                  Install Free, Then Upgrade
+                  Upgrade to PRO
                 </a>
-                <p className="mt-3 text-center text-xs text-slate-500">
-                  Upgrade inside the extension on chatgpt.com
-                </p>
-                <p className="mt-1 text-center text-xs text-slate-500">
-                  <a
-                    href="#how-upgrading-works"
-                    className="text-cyan-400 hover:text-cyan-300 underline underline-offset-2"
-                  >
-                    How upgrading works
-                  </a>
-                </p>
               </StaggerItem>
 
               {/* LIFETIME plan */}
@@ -2148,98 +2132,20 @@ export default function Home() {
                   rel="noopener noreferrer"
                   className="block w-full py-4 rounded-xl bg-gradient-to-r from-fuchsia-500 to-purple-600 text-center font-bold text-white hover:shadow-lg hover:shadow-fuchsia-500/25 transition-all hover:scale-[1.02] mt-auto"
                 >
-                  Buy Lifetime on Stripe
+                  Get Lifetime
                 </a>
                 <p className="mt-3 text-center text-xs text-slate-500">
-                  Pay right here, no install needed first
-                </p>
-                <p className="mt-1 text-center text-xs text-slate-500">
-                  Use the email you&apos;ll sign in to the extension with.
-                </p>
-                <p className="mt-1 text-center text-xs text-slate-500">
                   14-day money-back guarantee
+                </p>
+                <p className="mt-1 text-center text-xs text-slate-500">
+                  Pay with the email you&apos;ll sign in to the extension with.
                 </p>
               </StaggerItem>
             </StaggerContainer>
 
-            {/* How upgrading works: answers "where do I actually pay?" */}
-            <div
-              id="how-upgrading-works"
-              className="mt-16 max-w-6xl mx-auto scroll-mt-28"
-            >
-              <h3 className="text-center text-2xl font-bold text-white mb-2">
-                How upgrading works
-              </h3>
-              <p className="text-center text-sm text-slate-400 mb-8">
-                The extension itself is a free install. Here is where you pay
-                for PRO or Lifetime.
-              </p>
-              <div className="grid gap-6 md:grid-cols-2">
-                {[
-                  {
-                    title: "PRO (monthly or annual)",
-                    accent: "cyan",
-                    steps: [
-                      "Install AI Workspace for free and open chatgpt.com.",
-                      "Open the AI Workspace menu and click Upgrade (the crown icon).",
-                      "Pick monthly ($6.99/mo) or annual ($59/yr) and pay on Stripe's secure checkout. PRO unlocks on the ChatGPT account you're signed in with.",
-                    ],
-                  },
-                  {
-                    title: "Lifetime ($99 once)",
-                    accent: "fuchsia",
-                    steps: [
-                      "Click “Buy Lifetime on Stripe” above and pay once with your email.",
-                      "Install AI Workspace and open chatgpt.com.",
-                      "Sign in to the extension with that same email. Lifetime is already on your account.",
-                    ],
-                  },
-                ].map((plan) => (
-                  <div
-                    key={plan.title}
-                    className={`p-6 rounded-2xl border bg-slate-900/50 backdrop-blur-sm ${
-                      plan.accent === "cyan"
-                        ? "border-cyan-500/30"
-                        : "border-fuchsia-500/30"
-                    }`}
-                  >
-                    <h4
-                      className={`text-sm font-bold uppercase tracking-wider mb-4 ${
-                        plan.accent === "cyan"
-                          ? "text-cyan-400"
-                          : "text-fuchsia-300"
-                      }`}
-                    >
-                      {plan.title}
-                    </h4>
-                    <ol className="space-y-3">
-                      {plan.steps.map((step, i) => (
-                        <li
-                          key={i}
-                          className="flex items-start gap-3 text-sm text-slate-300"
-                        >
-                          <span
-                            className={`mt-0.5 h-6 w-6 flex-shrink-0 rounded-full flex items-center justify-center text-xs font-bold ${
-                              plan.accent === "cyan"
-                                ? "bg-cyan-500/20 text-cyan-300"
-                                : "bg-fuchsia-500/20 text-fuchsia-300"
-                            }`}
-                          >
-                            {i + 1}
-                          </span>
-                          <span>{step}</span>
-                        </li>
-                      ))}
-                    </ol>
-                  </div>
-                ))}
-              </div>
-            </div>
-
             <div className="mt-12 text-center">
               <p className="text-sm text-slate-500">
-                Secure payment via Stripe. Monthly and annual plans can be
-                cancelled anytime.
+                Secure payment via Stripe. Cancel anytime.
               </p>
             </div>
           </div>

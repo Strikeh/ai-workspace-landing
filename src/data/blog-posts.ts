@@ -13,6 +13,152 @@
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "onboard-users-chatgpt-built-app",
+    title: "Built an App with ChatGPT? How to Onboard Your First Users",
+    excerpt:
+      "You shipped a web app with ChatGPT's help, but new users sign up and leave. Seven steps, with reusable prompts, to get them to the moment your app is useful.",
+    date: "Dec 2, 2026",
+    readTime: "6 min read",
+    category: "Tutorial",
+    image: "/images/blog/onboard-users-chatgpt-built-app/hero.jpg",
+    imageAlt:
+      "A dotted path with three pins leading to an app window with a tooltip, showing how to onboard your first users",
+    ogImage: "/images/blog/onboard-users-chatgpt-built-app/hero.jpg",
+    content: `
+      <p class="text-xl leading-relaxed text-slate-300 mb-8">
+        ChatGPT made building the app the easy part. You described what you wanted, pasted errors back in, and a few evenings later you had something that works. Then the first real users sign up, look around for thirty seconds, and never come back. This guide shows you how to <strong class="text-white">onboard your first users</strong> so they stay.
+      </p>
+
+      <p class="text-slate-300 mb-6">
+        That usually isn't a sign the app is bad. It means the app doesn't explain itself yet. You know where everything is because you built it. A new user lands on an empty dashboard with no idea what to do first.
+      </p>
+
+      <blockquote class="mb-10">
+        <strong class="text-white">TL;DR:</strong> Define the one action that shows a new user your app is useful, cut every step in the way, then add a welcome message, a short tour on the real screen, helpful empty states and a feedback button. Each step below comes with a ChatGPT prompt you can reuse.
+      </blockquote>
+
+      <p class="text-slate-300 mb-6">
+        I'm Christophe. I build AI Workspace, and I also build <a href="https://stepsome.com/?utm_source=getaiworkspace&amp;utm_medium=blog&amp;utm_campaign=onboarding-post" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:text-cyan-300">Stepsome</a>, a second Chrome extension for exactly this problem, so I'll mention it near the end. Everything before that works with any tool, or with none.
+      </p>
+
+      <div class="rounded-2xl border border-cyan-500/20 bg-cyan-500/10 p-6 mb-8">
+        <p class="text-slate-300 m-0">
+          <strong class="text-white">Tip:</strong> save the prompts below in your <a href="/prompt-library" class="text-cyan-400 hover:text-cyan-300">AI Workspace prompt library</a>, so you can reuse them for every app or feature you launch. Not sure how to set one up? Read <a href="/blog/chatgpt-prompt-library" class="text-cyan-400 hover:text-cyan-300">how to build a ChatGPT prompt library</a>.
+        </p>
+      </div>
+
+      <h2 class="text-2xl font-bold text-white mt-12 mb-6">1. Decide What "First Value" Means</h2>
+
+      <p class="text-slate-300 mb-6">
+        Before you add a single tooltip, write down one sentence: <em>a new user has succeeded when they…</em> For a todo app that might be "…have created their first list." For an invoicing tool, "…have sent their first invoice."
+      </p>
+
+      <p class="text-slate-300 mb-6">
+        Everything else in onboarding exists to get people to that sentence as fast as possible.
+      </p>
+
+      <pre class="bg-slate-950/70 border border-white/10 rounded-lg p-4 overflow-x-auto text-sm text-slate-300 whitespace-pre-wrap mb-8"><code>Here is a description of my web app: [paste a short description].
+Who is the typical new user, and what is the single action that shows them the app is useful? Give me three candidates and say which one you would pick.</code></pre>
+
+      <h2 class="text-2xl font-bold text-white mt-12 mb-6">2. Map the Shortest Path to It</h2>
+
+      <p class="text-slate-300 mb-6">
+        Click through your own app as if you'd never seen it, from sign-up to that first-value action. Count the clicks and write down every point where a stranger could hesitate: an unclear button, a form with too many fields, a screen with nothing on it.
+      </p>
+
+      <p class="text-slate-300 mb-6">
+        Cut what you can before you explain anything. A step you remove doesn't need onboarding.
+      </p>
+
+      <pre class="bg-slate-950/70 border border-white/10 rounded-lg p-4 overflow-x-auto text-sm text-slate-300 whitespace-pre-wrap mb-8"><code>These are the steps a new user takes in my app to [first-value action]: [list the steps].
+Which steps could I remove, merge or postpone until later? Where is a new user most likely to get stuck?</code></pre>
+
+      <h2 class="text-2xl font-bold text-white mt-12 mb-6">3. Write a Welcome Message With One Next Step</h2>
+
+      <p class="text-slate-300 mb-6">
+        The first screen after sign-up should say what the app is for and what to do now, in two short sentences and one button. Not a feature list, not a video, not a six-step carousel.
+      </p>
+
+      <pre class="bg-slate-950/70 border border-white/10 rounded-lg p-4 overflow-x-auto text-sm text-slate-300 whitespace-pre-wrap mb-8"><code>Write three versions of a welcome message for new users of my app, [one-line description].
+Each version: a title of at most 6 words, one sentence of body text, and a button label that starts the first task: [first-value action]. Plain language, no exclamation marks.</code></pre>
+
+      <h2 class="text-2xl font-bold text-white mt-12 mb-6">4. Onboard Your First Users With a Short Product Tour</h2>
+
+      <p class="text-slate-300 mb-6">
+        A <strong class="text-white">product tour</strong> points at the actual buttons in your app, one step at a time: "Click New project," "Give it a name," "Invite a teammate." Keep it to three to five steps, and let the user do each step themselves rather than clicking Next through a slideshow.
+      </p>
+
+      <p class="text-slate-300 mb-6">
+        Write every step as what the user gains, not what the button is called. "Create your first project" beats "This is the New project button."
+      </p>
+
+      <pre class="bg-slate-950/70 border border-white/10 rounded-lg p-4 overflow-x-auto text-sm text-slate-300 whitespace-pre-wrap mb-8"><code>Here are the steps of my onboarding tour: [list the clicks].
+Rewrite each step as a title of at most 5 words and one sentence of body text that tells the user what they get from this step. Keep it friendly and concrete.</code></pre>
+
+      <h2 class="text-2xl font-bold text-white mt-12 mb-6">5. Fix Your Empty States</h2>
+
+      <p class="text-slate-300 mb-6">
+        An empty table or dashboard is the most common dead end in a new app. Replace "No items yet" with a sentence that explains what will appear there and a button that creates the first one, or sample data the user can delete later.
+      </p>
+
+      <pre class="bg-slate-950/70 border border-white/10 rounded-lg p-4 overflow-x-auto text-sm text-slate-300 whitespace-pre-wrap mb-8"><code>My app has these empty screens for new users: [list them].
+For each, write a short heading, one sentence explaining what will appear here, and a call-to-action button label.</code></pre>
+
+      <h2 class="text-2xl font-bold text-white mt-12 mb-6">6. Give People a Way to Tell You What Is Broken</h2>
+
+      <p class="text-slate-300 mb-6">
+        Early users find the bugs you never hit yourself, but most of them won't email you. They just leave. A small feedback button inside the app, ideally with a screenshot attached, turns those silent exits into bug reports.
+      </p>
+
+      <h2 class="text-2xl font-bold text-white mt-12 mb-6">7. Turn the Same Flow Into a Demo Video</h2>
+
+      <p class="text-slate-300 mb-6">
+        Your launch post, landing page and Product Hunt listing all need a short video of the app doing its job. If you mapped the shortest path in step 2, that path is your script: record it once, add zooms on the clicks and captions, and keep it under a minute.
+      </p>
+
+      <h2 class="text-2xl font-bold text-white mt-12 mb-6">Doing All of This Without Writing More Code</h2>
+
+      <p class="text-slate-300 mb-6">
+        You can build every step above by hand, or ask ChatGPT to write the code for a tour library. That works, but it means more code to maintain in an app you mostly generated, and tours that break the next time your markup changes. If you built your app with an AI builder, our <a href="/blog/rork-ai-vs-no-code-ai-builders-2026" class="text-cyan-400 hover:text-cyan-300">comparison of AI app builders</a> covers what those tools leave to you, and onboarding is one of those things.
+      </p>
+
+      <p class="text-slate-300 mb-6">
+        That's why I built <a href="https://stepsome.com/?utm_source=getaiworkspace&amp;utm_medium=blog&amp;utm_campaign=onboarding-post" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:text-cyan-300">Stepsome</a>. You open your app, click through the flow once, and it turns those clicks into:
+      </p>
+
+      <ul class="text-slate-300 mb-8 space-y-3 list-disc pl-6">
+        <li><strong class="text-white">An onboarding tour on your real screen</strong>, with welcome popups, tooltips, hotspots, checklists and announcement banners in the same editor.</li>
+        <li><strong class="text-white">A feedback widget</strong> that sends bug reports with screenshots to you.</li>
+        <li><strong class="text-white">A polished demo video</strong> of the same flow, with automatic zooms, captions and an optional AI voice-over.</li>
+      </ul>
+
+      <p class="text-slate-300 mb-6">
+        The only code is one script tag, and Stepsome gives you a ready-made prompt you can paste into ChatGPT or your AI coder to add it. There's no account to create, your tours stay in your browser, and the free plan covers your first website with three published tours or widgets. For the longer version, see the Stepsome guide on <a href="https://stepsome.com/blog/vibe-coded-app-onboarding-and-demo/?utm_source=getaiworkspace&amp;utm_medium=blog&amp;utm_campaign=onboarding-post" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:text-cyan-300">onboarding and a demo video for vibe-coded apps</a>.
+      </p>
+
+      <h2 class="text-2xl font-bold text-white mt-12 mb-6">Quick Checklist</h2>
+
+      <ul class="text-slate-300 mb-8 space-y-3 list-disc pl-6">
+        <li>One sentence that defines first value</li>
+        <li>The shortest path from sign-up to it, with unnecessary steps cut</li>
+        <li>A welcome message with one button</li>
+        <li>A tour of three to five steps on the real screen</li>
+        <li>Empty states that say what to do next</li>
+        <li>A feedback button inside the app</li>
+        <li>A demo video of the same flow for your launch</li>
+      </ul>
+
+      <p class="text-slate-300 mb-6">
+        If the prompts in this guide saved you time, that's what people who use AI Workspace every day say about its prompt library too; read their <a href="https://chromewebstore.google.com/detail/ai-workspace-pro-chatgpt/mngeddjcngpcdakdhfcbaefeonmmeomg/reviews" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:text-cyan-300">reviews in the Chrome Web Store</a>.
+      </p>
+
+      <div class="rounded-2xl border border-cyan-500/30 bg-cyan-500/10 p-6 mb-6">
+        <p class="text-slate-300 mb-4">Ready to give your app the onboarding it's missing?</p>
+        <a href="https://chromewebstore.google.com/detail/aofplkahadlfhpkhkjpcbfnokgggonck?utm_source=getaiworkspace&amp;utm_medium=blog&amp;utm_campaign=onboarding-post" target="_blank" rel="noopener noreferrer" class="inline-block bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-semibold px-5 py-2.5 rounded-lg">Add Stepsome to Chrome, free</a>
+      </div>
+    `,
+  },
+  {
     slug: "ai-workspace-vs-everyone",
     title: "ChatGPT Extension Comparison: AI Workspace vs Everyone",
     excerpt:

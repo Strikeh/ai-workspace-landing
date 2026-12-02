@@ -237,6 +237,7 @@ categories:
               - slug: "chatgpt-prompt-library"
               - slug: "chatgpt-work-agent-explained"
               - slug: "prompt-management-guide"
+              - slug: "onboard-users-chatgpt-built-app"
             tags: ["prompts", "library", "core"]
             notes: ""
           - id: "feat_quick_slash_access"

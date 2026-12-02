@@ -1,4 +1,4 @@
-﻿last_updated: "2026-10-25"
+﻿last_updated: "2026-12-02"
 blogs:
 
   - slug: "ai-workspace-vs-everyone"
@@ -644,3 +644,31 @@ blogs:
     word_count: 1600
     has_eeat_signals: false
     needs_update_reason: "Content is 110+ days old — needs freshness update. Missing internal links. No E-E-A-T signals."
+
+  - slug: "onboard-users-chatgpt-built-app"
+    title: "Built an App with ChatGPT? How to Onboard Your First Users"
+    file_path: "src/data/blog-posts.ts"
+    status: "published"
+    published_date: "2026-12-02"
+    content_type: "standalone"
+    cluster_id: null
+    blog_type: "how_to"
+    word_count: 1157
+    category: "Tutorial"
+    primary_keyword: "onboard your first users"
+    hero_image: "/images/blog/onboard-users-chatgpt-built-app/hero.jpg"
+    unique_angle: "Sub-audience nobody on this blog targets: people who built an app with ChatGPT and now lose new users; every step comes with a reusable prompt. Cross-promotes Stepsome (same author) with UTM-tagged links."
+    target_features:
+      - feat_prompt_library
+    competitors_mentioned: []
+    internal_links:
+      - /prompt-library
+      - /blog/chatgpt-prompt-library
+      - /blog/rork-ai-vs-no-code-ai-builders-2026
+    external_links:
+      - https://stepsome.com/ (utm_source=getaiworkspace, utm_medium=blog, utm_campaign=onboarding-post)
+      - https://stepsome.com/blog/vibe-coded-app-onboarding-and-demo/
+      - Chrome Web Store reviews (AI Workspace) and Stepsome install page
+    has_eeat_signals: true
+    eeat_signals: "Author disclosure (Christophe builds AI Workspace and Stepsome); Chrome Web Store review link"
+    notes: "No SERP data collected (cross-promotion post, not a keyword play). Hero image is Stepsome's onboarding illustration."

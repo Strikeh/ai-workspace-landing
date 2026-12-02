@@ -1,4 +1,15 @@
-﻿## 2026-10-25 21:50
+﻿## 2026-12-02 20:30
+**Action:** New blog "Built an App with ChatGPT? How to Onboard Your First Users" (onboard-users-chatgpt-built-app), saved as human-review; approved by the user and published the same day
+**Files:**
+- src/data/blog-posts.ts (new post at the top of blogPosts)
+- public/images/blog/onboard-users-chatgpt-built-app/hero.jpg (Stepsome onboarding illustration, 1200x630)
+- .seo-engine/data/content-map.yaml (registered, status human-review)
+- .seo-engine/data/features.yaml (feat_prompt_library blog_refs)
+- .seo-engine/data/seo-keywords.csv (onboard your first users)
+**Summary:** Seven onboarding steps with reusable ChatGPT prompts for people who built an app with ChatGPT, ending with Stepsome (same author) as the no-code option. Stepsome links carry utm_source=getaiworkspace&utm_medium=blog&utm_campaign=onboarding-post. Links to /prompt-library, chatgpt-prompt-library and rork-ai-vs-no-code-ai-builders-2026. No SERP data collected.
+**Triggered by:** user
+
+## 2026-10-25 21:50
 **Action:** AI Workspace Pro price change — $59/year ($4.92/mo) and $6.99/month (were $95.88/year and $9.99/month); lifetime stays $99
 **Files:**
 - src/app/page.tsx (pricing card), src/app/layout.tsx (Offer/AggregateOffer JSON-LD: 59, P1Y), src/app/faq/page.tsx, src/app/terms/page.tsx, src/app/chatgpt-{image-gallery,minimap,side-chat,workspaces}/page.tsx, src/data/guides.ts (6 FAQ answers)

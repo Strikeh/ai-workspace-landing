@@ -29,6 +29,18 @@ export function Footer() {
               conversations, images, notes, and GPTs securely — without sending
               data to the cloud.
             </p>
+            <p className="text-sm leading-relaxed text-slate-400 max-w-md">
+              Also by us:{" "}
+              <a
+                href="https://stepsome.com/?utm_source=getaiworkspace&utm_medium=footer&utm_campaign=cross-promo"
+                target="_blank"
+                rel="noopener"
+                className="text-cyan-400 hover:text-cyan-300 transition-colors"
+              >
+                Stepsome
+              </a>
+              , product tours and demo videos for your web app.
+            </p>
             <div className="flex gap-4">
               <a
                 href="https://x.com/Strikeh82"

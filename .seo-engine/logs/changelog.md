@@ -1,4 +1,12 @@
-﻿## 2026-12-02 20:30
+﻿## 2026-12-02 21:15
+**Action:** Footer link to Stepsome ("Also by us")
+**Files:**
+- src/components/Footer.tsx (line under the brand description)
+- src/app/blog/page.tsx (line under the copyright in the blog index footer)
+**Summary:** Cross-promotion link to https://stepsome.com/ with utm_source=getaiworkspace&utm_medium=footer&utm_campaign=cross-promo. Pages without a footer (blog posts, prompt-library, privacy, terms, etc.) don't show it.
+**Triggered by:** user
+
+## 2026-12-02 20:30
 **Action:** New blog "Built an App with ChatGPT? How to Onboard Your First Users" (onboard-users-chatgpt-built-app), saved as human-review; approved by the user and published the same day
 **Files:**
 - src/data/blog-posts.ts (new post at the top of blogPosts)

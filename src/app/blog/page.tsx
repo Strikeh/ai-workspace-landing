@@ -406,6 +406,18 @@ export default function BlogIndex() {
           <p>
             &copy; {new Date().getFullYear()} AI Workspace. All rights reserved.
           </p>
+          <p className="mt-2 text-sm">
+            Also by us:{" "}
+            <a
+              href="https://stepsome.com/?utm_source=getaiworkspace&utm_medium=footer&utm_campaign=cross-promo"
+              target="_blank"
+              rel="noopener"
+              className="text-cyan-400 hover:text-cyan-300 transition-colors"
+            >
+              Stepsome
+            </a>
+            , product tours and demo videos for your web app.
+          </p>
         </div>
       </footer>
     </div>

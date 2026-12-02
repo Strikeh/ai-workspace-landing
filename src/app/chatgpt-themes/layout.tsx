@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Custom ChatGPT Themes — GPTheme | AI Workspace",
   description:
-    "Personalize ChatGPT with GPTheme: change colors and fonts, control chat and prompt width, go full width, hide the header and footer, and switch light or dark themes in one click. Part of AI Workspace — 100% local and free to start.",
+    "Personalize ChatGPT with GPTheme: change colors and fonts, control chat and prompt width, go full width, hide the header and footer, and switch light or dark themes in one click. Part of AI Workspace — local-first and free to start.",
   keywords: [
     "chatgpt theme",
     "chatgpt themes",

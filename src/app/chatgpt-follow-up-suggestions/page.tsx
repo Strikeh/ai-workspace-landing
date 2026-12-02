@@ -66,11 +66,11 @@ const faqs = [
   },
   {
     q: "Does it send my conversation anywhere?",
-    a: "Heuristic mode is 100% local — nothing leaves your browser. Smart mode sends the latest reply's context securely to our servers to generate context-aware suggestions; we don't store or log your conversation content. Every organizing feature (folders, tags, notes, bookmarks) stays local regardless.",
+    a: "Heuristic mode runs locally — no conversation content is sent. Smart mode sends the latest reply's context securely to our servers to generate context-aware suggestions; we don't store or log your conversation content. Every organizing feature (folders, tags, notes, bookmarks) stays local regardless.",
   },
   {
     q: "Is it free?",
-    a: "Yes. Heuristic follow-up suggestions are free and unlimited, and every free user also gets 5 Smart (AI-powered, context-aware) follow-ups each week. Pro unlocks unlimited Smart suggestions, alongside unlimited prompts, vaults and notes, encrypted storage and more.",
+    a: "Yes. Heuristic follow-up suggestions are free and unlimited, and every free user also gets 5 Smart (AI-powered, context-aware) follow-ups each week. Pro unlocks unlimited Smart suggestions, alongside unlimited prompts, vaults and notes, vault encryption and more.",
   },
   {
     q: "Which platforms are supported?",
@@ -396,7 +396,7 @@ export default function FollowUpSuggestionsPage() {
             Honest about your data
           </h2>
           <p className="text-slate-400 max-w-2xl mx-auto m-0">
-            Heuristic mode is 100% local — nothing leaves your browser. Smart
+            Heuristic mode runs locally — no conversation content is sent. Smart
             mode sends the latest reply's context securely to our servers to
             generate context-aware suggestions; we don't store or log your
             conversation content. Folders, tags, notes and bookmarks always stay

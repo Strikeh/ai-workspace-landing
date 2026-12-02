@@ -70,7 +70,7 @@ const faqs = [
   },
   {
     q: "Is the minimap free?",
-    a: "AI Workspace is free to install and the core features are free forever. The full Smart Conversation Outline is part of the Pro plan ($4.92/month billed annually), together with unlimited prompts, notes, vaults, and encrypted storage.",
+    a: "AI Workspace is free to install and the core features are free forever. The full Smart Conversation Outline is part of the Pro plan ($4.92/month billed annually), together with unlimited prompts, notes, vaults, and vault encryption.",
   },
 ];
 
@@ -159,7 +159,7 @@ export default function ChatGPTMinimapPage() {
               </a>
             </div>
             <p className="text-xs text-slate-500">
-              4.5★ on Chrome Web Store • No account required • Updated June
+              4.5★ on Chrome Web Store • No sign-up required • Updated June
               2026
             </p>
 

@@ -22,7 +22,7 @@ const pageUrl = "https://getaiworkspace.com/chatgpt-bookmarks";
 export const metadata: Metadata = {
   title: "ChatGPT Bookmarks: Save & Jump Back to Any Message | AI Workspace",
   description:
-    "Bookmark any ChatGPT message with one click and jump straight back to it from a Bookmarks sidebar. Anchored to the exact message, grouped by chat, 100% local.",
+    "Bookmark any ChatGPT message with one click and jump straight back to it from a Bookmarks sidebar. Anchored to the exact message, grouped by chat, stored locally.",
   keywords: [
     "ChatGPT bookmarks",
     "save ChatGPT message",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "ChatGPT Bookmarks: Save & Jump Back to Any Message",
     description:
-      "Bookmark any ChatGPT message with one click and jump straight back to it from a Bookmarks sidebar. Anchored, grouped by chat, 100% local.",
+      "Bookmark any ChatGPT message with one click and jump straight back to it from a Bookmarks sidebar. Anchored, grouped by chat, stored locally.",
     url: pageUrl,
     siteName: "AI Workspace",
     locale: "en_US",
@@ -64,11 +64,11 @@ const faqs = [
   },
   {
     q: "Are bookmarks stored privately?",
-    a: "Yes. Bookmarks are saved 100% locally in your browser and never leave your device — no server, no account required.",
+    a: "Yes. Bookmarks are saved locally in your browser and are not uploaded to our servers. No sign-up required.",
   },
   {
     q: "Is it free?",
-    a: "Yes — bookmarks are part of the free plan. Pro unlocks unlimited notes, the AI-powered Enhanced follow-up suggestions, encrypted storage, and the rest of the Pro feature set.",
+    a: "Yes — bookmarks are part of the free plan. Pro unlocks unlimited notes, the AI-powered Enhanced follow-up suggestions, encrypted vaults, and the rest of the Pro feature set.",
   },
   {
     q: "Which platforms are supported?",
@@ -187,7 +187,7 @@ export default function BookmarksPage() {
               ChatGPT message with one click. A bookmark icon sits under each
               message; saved messages collect in a Bookmarks sidebar with
               ‘Current Chat’ and ‘All Bookmarks’ tabs, and clicking one jumps you
-              right back to it. Everything stays 100% local in your browser.
+              right back to it. Bookmarks are stored locally in your browser.
             </p>
           </div>
         </div>
@@ -269,8 +269,8 @@ export default function BookmarksPage() {
               },
               {
                 icon: Lock,
-                title: "100% local & private",
-                body: "Bookmarks are stored in your browser and never sent anywhere. No account needed to use them.",
+                title: "Stored locally",
+                body: "Bookmarks are stored in your browser, not on our servers. No sign-up needed to use them.",
               },
             ].map((item, i) => (
               <div
@@ -323,11 +323,11 @@ export default function BookmarksPage() {
         <div className="mx-auto max-w-4xl px-6 lg:px-8 text-center">
           <Shield className="w-10 h-10 text-cyan-400 mx-auto mb-4" />
           <h2 className="text-2xl font-bold text-white mb-3">
-            100% local by design
+            Local by design
           </h2>
           <p className="text-slate-400 max-w-2xl mx-auto m-0">
-            Bookmarks are stored in your browser and never leave your device —
-            just like folders, tags and highlights. No server, no tracking.
+            Bookmarks are stored in your browser and aren&apos;t uploaded to our
+            servers — just like folders, tags and highlights.
           </p>
         </div>
       </section>

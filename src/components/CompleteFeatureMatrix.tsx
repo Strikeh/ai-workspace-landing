@@ -117,11 +117,11 @@ export default function CompleteFeatureMatrix() {
       borderColor: "hover:border-blue-500/30",
       blobColor: "bg-blue-500/10",
       features: [
-        "100% Local-first",
-        "Encrypted Vaults",
-        "Zero Tracking",
-        "GDPR Compliant",
-        "No Data Collection",
+        "Local-first storage",
+        "Encrypted Prompt Vaults",
+        "Anonymous usage stats only",
+        "Optional Cloud Sync (Pro)",
+        "Transparent Privacy Policy",
       ],
     },
   ];

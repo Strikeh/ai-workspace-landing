@@ -107,12 +107,13 @@ export default function TermsPage() {
               <li>Integration with ChatGPT, Claude, and Grok platforms</li>
               <li>Image gallery for AI-generated content</li>
               <li>Custom GPT management and discovery</li>
-              <li>Encrypted vault functionality for sensitive data</li>
+              <li>Encrypted vaults for sensitive prompts, folders and tags</li>
               <li>Analytics dashboard for usage insights</li>
             </ul>
             <p className="mt-4" style={{ color: "var(--color-text)" }}>
-              All data processing happens locally on your device unless
-              explicitly stated otherwise.
+              Organisational data is processed locally on your device. Licensing,
+              anonymous usage statistics, AI features and optional cloud sync
+              involve our servers, as described in the Privacy Policy.
             </p>
           </section>
 
@@ -194,7 +195,7 @@ export default function TermsPage() {
               <li>Unlimited folders & prompt categories</li>
               <li>Image Gallery with search and download capabilities</li>
               <li>Pinned messages & advanced notes</li>
-              <li>End-to-end encrypted storage</li>
+              <li>Encrypted vaults (AES-256-GCM) for prompts, folders and tags</li>
               <li>Full Image Gallery access</li>
               <li>GPT Manager with discovery features</li>
               <li>Multi-platform support (ChatGPT, Claude, Grok)</li>
@@ -231,17 +232,30 @@ export default function TermsPage() {
               5. Data and Privacy
             </h2>
             <p style={{ color: "var(--color-text)" }}>
-              AI Workspace is designed to be privacy-first:
+              AI Workspace is designed to be local-first:
             </p>
             <ul
               className="list-disc list-inside space-y-2 mt-3"
               style={{ color: "var(--color-text-secondary)" }}
             >
-              <li>All data is stored locally on your device</li>
               <li>
-                We do not collect, store, or transmit your personal information
+                Workspaces, folders, tags, notes, highlights and prompts are
+                stored locally on your device
               </li>
-              <li>Encrypted vaults use AES-256 encryption</li>
+              <li>
+                We process limited personal data (your ChatGPT user ID, email
+                and name) for account registration and licensing, plus
+                anonymous, aggregated usage statistics
+              </li>
+              <li>
+                AI features send the content they need through our servers to
+                OpenAI; optional cloud sync (Pro) stores workspace, folder and
+                tag names and chat-to-folder mappings on our servers
+              </li>
+              <li>
+                Encrypted vaults use AES-256-GCM for the prompts, folders and
+                tags they contain; other data is not encrypted
+              </li>
               <li>You are responsible for backing up your local data</li>
             </ul>
             <p className="mt-4" style={{ color: "var(--color-text)" }}>

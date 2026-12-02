@@ -71,7 +71,7 @@ const featureCards = [
   },
   {
     icon: Shield,
-    title: "Local and privacy-first",
+    title: "Local-first",
     description:
       "The feature runs inside your browser workflow, so you can organize conversations without adding friction to your process.",
     accent: "text-emerald-400",
@@ -191,7 +191,7 @@ const platformCards = [
   },
   {
     icon: Shield,
-    text: "No account required to start using the extension",
+    text: "No sign-up required to start using the extension",
   },
   {
     icon: CheckCircle2,

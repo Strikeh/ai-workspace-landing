@@ -92,7 +92,7 @@ const featureCategories = [
   {
     icon: ShieldCheck,
     title: "Privacy First",
-    description: "100% local storage, encrypted vaults, and zero tracking.",
+    description: "Local-first storage, encrypted prompt vaults, and only anonymous usage stats.",
     color: "text-blue-400",
     bgColor: "bg-blue-500/10",
   },

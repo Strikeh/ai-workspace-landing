@@ -75,7 +75,7 @@ export const comparePages: ComparePage[] = [
       },
       {
         title: "AES-256 encrypted vaults for sensitive work",
-        body: `<p class="text-slate-300 mb-4">Both extensions store data locally in your browser, which is the right call. AI Workspace Pro adds an extra layer: <strong class="text-white">optional AES-256 encrypted vaults</strong> for workspaces that hold sensitive client material. If you handle NDA-covered work inside ChatGPT, that's not a nice-to-have.</p>`,
+        body: `<p class="text-slate-300 mb-4">Both extensions store data locally in your browser, which is the right call. AI Workspace Pro adds an extra layer: <strong class="text-white">optional AES-256 encrypted vaults</strong> that protect the prompts, folders and tags of workspaces holding sensitive client material. If you handle NDA-covered work inside ChatGPT, that's not a nice-to-have.</p>`,
       },
       {
         title: "Highlighting, image gallery, and Tangent View",
@@ -112,7 +112,7 @@ export const comparePages: ComparePage[] = [
       },
       {
         q: "What's the main difference between GPT Master and AI Workspace Pro?",
-        a: "Scope. GPT Master polishes a single ChatGPT account with folders, bookmarks, Side Chat, and a prompt optimizer. AI Workspace Pro adds a structural layer — unlimited isolated workspaces with optional AES-256 encryption — and works across three AI platforms.",
+        a: "Scope. GPT Master polishes a single ChatGPT account with folders, bookmarks, Side Chat, and a prompt optimizer. AI Workspace Pro adds a structural layer — unlimited isolated workspaces with optional AES-256 encrypted vaults — and works across three AI platforms.",
       },
       {
         q: "Does AI Workspace Pro have Side Chat or a prompt optimizer like GPT Master?",
@@ -120,7 +120,7 @@ export const comparePages: ComparePage[] = [
       },
       {
         q: "Are GPT Master and AI Workspace Pro both private?",
-        a: "Both take a local-first approach — GPT Master claims local browser storage, and AI Workspace Pro stores everything locally with zero telemetry. AI Workspace Pro additionally offers optional AES-256 encrypted vaults for workspaces containing sensitive client data.",
+        a: "Both take a local-first approach — GPT Master claims local browser storage, and AI Workspace Pro stores your organization locally in your browser, with only anonymous, aggregated usage counts and optional Pro sync limited to names and folder mappings. Its AI features, such as Side Chat and the Prompt Optimizer, send the content they need through our server to OpenAI. AI Workspace Pro additionally offers optional AES-256 encrypted vaults that protect the prompts, folders and tags of sensitive client workspaces.",
       },
     ],
     bottomLine: `<p class="text-slate-300 mb-4">This one isn't a knockout either way. <strong class="text-white">GPT Master earns its 4.8★</strong> — if ChatGPT is your only AI tool and you want the most polished, most established option, install it and you'll be happy. But the gap has narrowed: AI Workspace Pro now matches its Side Chat and Prompt Optimizer, and pulls ahead the moment your work outgrows one account — multiple clients, multiple platforms, sensitive material, or threads long enough to need a 73% memory cut. If our side of the table looks like your workflow, <a href="https://chromewebstore.google.com/detail/aiworkspace-pro/mngeddjcngpcdakdhfcbaefeonmmeomg" class="text-cyan-400 hover:text-cyan-300">try AI Workspace Pro free</a> — and if you're weighing other options too, our <a href="/superpower-chatgpt-alternative" class="text-cyan-400 hover:text-cyan-300">Superpower ChatGPT comparison</a> covers the other big name in this space.</p>`,

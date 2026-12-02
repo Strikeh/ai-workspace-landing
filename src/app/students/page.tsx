@@ -149,7 +149,7 @@ export default function StudentsPage() {
               { value: "10,000+", label: "Students" },
               { value: "45 min", label: "Saved per Day" },
               { value: "4\u00d7", label: "Better Study Sessions" },
-              { value: "100%", label: "Local & Private" },
+              { value: "Local", label: "First Storage" },
             ].map((stat, i) => (
               <div key={i}>
                 <div className="text-3xl md:text-4xl font-bold text-purple-400 mb-1">
@@ -548,7 +548,7 @@ export default function StudentsPage() {
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-purple-900/30 via-black to-black pointer-events-none" />
         <div className="max-w-4xl mx-auto text-center relative z-10">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-900/30 border border-purple-800 text-purple-300 text-sm font-medium mb-8">
-            <span>Free to install \u2014 no account needed</span>
+            <span>Free to install \u2014 no sign-up needed</span>
           </div>
           <h2 className="text-4xl md:text-5xl font-bold mb-6">
             Ready to Study Smarter?
@@ -599,7 +599,7 @@ export default function StudentsPage() {
             />
             <FaqItem
               question="Is my data private?"
-              answer="100% private. All your folders, prompts, and settings are stored locally in your browser. Nothing is sent to our servers. Your study notes stay yours."
+              answer="Your folders, prompts, and settings are stored locally in your browser, and your study notes aren't uploaded to our servers. Only AI features you choose to use send content (via our server to OpenAI)."
             />
             <FaqItem
               question="Can I use it across multiple subjects?"

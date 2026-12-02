@@ -67,7 +67,7 @@ const featureCards = [
     icon: Shield,
     title: "Private and local",
     description:
-      "It all happens in your browser. No conversation data is sent anywhere, and there's no account to create.",
+      "Trimming happens in your browser and doesn't send your conversation anywhere. No sign-up form.",
     accent: "text-pink-400",
     bg: "bg-pink-500/15",
   },
@@ -131,7 +131,7 @@ const faqItems = [
   {
     question: "Is Smart Thread Trimming safe and private?",
     answer:
-      "Yes. Everything happens locally in your browser. No conversation content is sent to any server, there is no account to create, and AI Workspace stores its data on your device.",
+      "Yes. Trimming happens locally in your browser and sends no conversation content to any server. It only hides old messages on the page; your ChatGPT history is untouched.",
   },
   {
     question: "Is it free?",
@@ -486,7 +486,7 @@ export default function FixChatGptLagPage() {
             <p className="mx-auto mb-10 max-w-2xl text-lg text-slate-400">
               Install AI Workspace and turn on Smart Thread Trimming — your
               longest conversations stay quick, and nothing is ever lost. Free to
-              start, no account required.
+              start, no sign-up required.
             </p>
             <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
               <a

@@ -30,7 +30,7 @@ export default function CompareHubPage() {
       href: "/superpower-chatgpt-alternative",
       name: "Superpower ChatGPT",
       description:
-        "The longest-standing ChatGPT extension vs the local-first alternative. Folders, prompts, cloud sync vs workspaces, encryption, and privacy.",
+        "The longest-standing ChatGPT extension vs the local-first alternative. Folders, prompts, sync, workspaces, encryption, and privacy compared.",
       tag: "Extension",
     },
     ...comparePages.map((page) => ({
@@ -125,8 +125,8 @@ export default function CompareHubPage() {
             Or just try it yourself
           </h2>
           <p className="text-slate-400 mb-8">
-            The core features are free forever, there is no account to create,
-            and everything stays on your device. The fastest comparison is
+            The core features are free forever, there is no sign-up form,
+            and your organisation is stored on your device. The fastest comparison is
             five minutes of real use.
           </p>
           <a

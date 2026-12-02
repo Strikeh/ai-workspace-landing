@@ -121,7 +121,7 @@ const whyCards = [
   },
   {
     icon: Shield,
-    text: "Runs locally in your browser — no account, no data sent away",
+    text: "Runs locally in your browser — no sign-up needed",
   },
 ];
 

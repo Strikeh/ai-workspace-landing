@@ -419,7 +419,7 @@ export default function AiTagsPage() {
           <p className="text-slate-400 max-w-2xl mx-auto m-0">
             To suggest and assign tags, only your chat titles are sent securely
             to our server, which calls the AI model and returns tag names. Your
-            conversation content never leaves ChatGPT, and the tags are stored
+            conversation content isn&apos;t sent, and the tags are stored
             locally in your browser.
           </p>
         </div>

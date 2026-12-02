@@ -104,7 +104,7 @@ export default function FreelancersPage() {
               { value: "2,000+", label: "Freelancers" },
               { value: "40 min", label: "Saved per Day" },
               { value: "3\u00d7", label: "Faster Deliverables" },
-              { value: "100%", label: "Local & Private" },
+              { value: "Local", label: "First Storage" },
             ].map((stat, i) => (
               <div key={i}>
                 <div className="text-3xl md:text-4xl font-bold text-emerald-400 mb-1">{stat.value}</div>
@@ -314,7 +314,7 @@ export default function FreelancersPage() {
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-emerald-900/30 via-black to-black pointer-events-none" />
         <div className="max-w-4xl mx-auto text-center relative z-10">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-900/30 border border-emerald-800 text-emerald-300 text-sm font-medium mb-8">
-            <span>Free to install \u2014 no account needed</span>
+            <span>Free to install \u2014 no sign-up needed</span>
           </div>
           <h2 className="text-4xl md:text-5xl font-bold mb-6">Ready to Get Organized?</h2>
           <p className="text-xl text-gray-400 mb-10 max-w-2xl mx-auto">2,000+ freelancers already switched. Start saving 40 minutes a day from day one.</p>
@@ -344,7 +344,7 @@ export default function FreelancersPage() {
             <FaqItem question="Is AI Workspace free for freelancers?" answer="Yes, the core features are completely free. Folders, workspaces, saved prompts, and instant search are all included at no cost." />
             <FaqItem question="How many client workspaces can I create?" answer="The free plan includes up to 3 workspaces. A Pro plan gives you unlimited workspaces for freelancers managing many clients simultaneously." />
             <FaqItem question="Can I import my existing ChatGPT chats?" answer="Yes, you can organize your existing chats into folders and workspaces. The search also indexes all your past conversations, not just new ones." />
-            <FaqItem question="Is my client data private?" answer="Completely. All data is stored locally in your browser. Nothing is sent to our servers. Your client files, prompts, and chats never leave your machine." />
+            <FaqItem question="Is my client data private?" answer="Your workspaces, folders, prompts and notes are stored locally in your browser. Organising doesn't upload your chats; only AI features you choose to use send content (via our server to OpenAI)." />
             <FaqItem question="Does it work with Claude or other AI tools?" answer="Currently AI Workspace is optimized for ChatGPT. Support for Claude, Gemini, and other models is on our roadmap." />
           </div>
         </div>

@@ -36,19 +36,13 @@ const XIcon = () => (
 
 const rows = [
   {
-    feature: "100% local storage (no cloud sync)",
+    feature: "Local-first storage (cloud sync optional)",
     us: true,
     them: false,
     highlight: true,
   },
   {
-    feature: "AES-256 encrypted workspaces",
-    us: true,
-    them: false,
-    highlight: true,
-  },
-  {
-    feature: "Zero telemetry — no data sent to servers",
+    feature: "AES-256 encrypted prompt vaults",
     us: true,
     them: false,
     highlight: true,
@@ -115,9 +109,10 @@ export default function CompetitorComparison() {
           <p className="text-lg leading-relaxed text-slate-400">
             Both extensions add powerful features to ChatGPT — but{" "}
             <span className="text-white font-medium">
-              only AI Workspace keeps your data 100% on your device
+              AI Workspace keeps your organisation on your device
             </span>
-            . Your conversations, prompts, and notes never leave your browser.
+            . Folders, prompts, notes and highlights are stored locally in your
+            browser; cloud sync is optional.
           </p>
         </div>
 
@@ -205,12 +200,12 @@ export default function CompetitorComparison() {
           </svg>
           <div>
             <p className="text-sm font-semibold text-white mb-1">
-              Privacy by design — not by policy
+              Local-first by design
             </p>
             <p className="text-sm text-slate-400">
               Superpower ChatGPT syncs your data to their servers. AI Workspace
-              stores everything locally in your browser with optional AES-256
-              encryption — no account required, no data leaving your device.{" "}
+              stores your organisation locally in your browser, with optional
+              cloud sync and AES-256 encrypted prompt vaults.{" "}
               <Link
                 href="/privacy"
                 className="text-cyan-400 hover:text-cyan-300 underline"

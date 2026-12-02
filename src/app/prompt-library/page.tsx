@@ -304,10 +304,10 @@ export default function PromptLibraryPage() {
                 icon: MousePointerClick,
                 text: "Works directly in ChatGPT, Claude & Grok",
               },
-              { icon: Shield, text: "Fully local & privacy-first" },
+              { icon: Shield, text: "Local-first storage" },
               {
                 icon: CheckCircle2,
-                text: "Easy installation, no account required",
+                text: "Easy installation, no sign-up required",
               },
               { icon: Layout, text: "Professional UI & modern UX" },
             ].map((item, i) => (

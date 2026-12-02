@@ -132,7 +132,7 @@ export default function GuidesPage() {
             <ArrowRight className="w-5 h-5" />
           </a>
           <p className="mt-6 text-sm text-slate-500">
-            Free forever • No account required • 100% local-first
+            Free forever • No sign-up required • Local-first
           </p>
         </div>
       </section>

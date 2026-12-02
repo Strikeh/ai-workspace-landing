@@ -62,7 +62,7 @@ const faqs = [
   },
   {
     q: "Does Side Chat send my conversation anywhere?",
-    a: "To answer a question, the passage you selected plus your question are sent securely to AI Workspace's servers, which call the AI model and stream the answer back. We do not store or log your conversation content. This is the one AI Workspace feature that needs a server round-trip — organizing features like folders, tags, and highlights stay 100% local in your browser.",
+    a: "To answer a question, the passage you selected plus your question are sent securely to AI Workspace's servers, which call the AI model (OpenAI) and stream the answer back. We do not store or log your conversation content. Other AI features (Summarize, Prompt Optimizer, Smart follow-ups, AI Tags, Tangent View) work the same way; organizing features like folders, tags, and highlights are stored locally in your browser.",
   },
   {
     q: "Are the answers streamed?",
@@ -70,7 +70,7 @@ const faqs = [
   },
   {
     q: "Is Side Chat free?",
-    a: "Side Chat is a Pro feature ($4.92/month billed annually). Pro also includes unlimited prompts, vaults and notes, encrypted storage, the full Image Gallery, and the Smart Conversation Outline. The core organization features of AI Workspace remain free forever.",
+    a: "Side Chat is a Pro feature ($4.92/month billed annually). Pro also includes unlimited prompts, vaults and notes, vault encryption, the full Image Gallery, and the Smart Conversation Outline. The core organization features of AI Workspace remain free forever.",
   },
   {
     q: "Which platforms support Side Chat?",
@@ -468,9 +468,9 @@ export default function SideChatPage() {
           <p className="text-slate-400 max-w-2xl mx-auto m-0">
             Answering a question needs an AI model, so the passage you select
             and your question are sent securely to our servers to generate the
-            reply. We don&apos;t store or log your conversation content. Every
-            other AI Workspace feature — folders, tags, highlights, the image
-            gallery — stays 100% local in your browser.
+            reply. We don&apos;t store or log your conversation content. Organizing
+            features — folders, tags, highlights, the image gallery — store
+            their data locally in your browser.
           </p>
         </div>
       </section>

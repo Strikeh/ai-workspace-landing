@@ -104,7 +104,7 @@ export default function TeamsPage() {
               { value: "800+", label: "Teams" },
               { value: "60 min", label: "Saved per Team Member/Day" },
               { value: "3\u00d7", label: "Faster New Hire Onboarding" },
-              { value: "100%", label: "Local & Private" },
+              { value: "Local", label: "First Storage" },
             ].map((stat, i) => (
               <div key={i}>
                 <div className="text-3xl md:text-4xl font-bold text-cyan-400 mb-1">{stat.value}</div>
@@ -314,7 +314,7 @@ export default function TeamsPage() {
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-cyan-900/30 via-black to-black pointer-events-none" />
         <div className="max-w-4xl mx-auto text-center relative z-10">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-900/30 border border-cyan-800 text-cyan-300 text-sm font-medium mb-8">
-            <span>Free to install \u2014 no account needed</span>
+            <span>Free to install \u2014 no sign-up needed</span>
           </div>
           <h2 className="text-4xl md:text-5xl font-bold mb-6">Ready to Equip Your Team?</h2>
           <p className="text-xl text-gray-400 mb-10 max-w-2xl mx-auto">800+ teams already use it. Consistent AI output from every team member from day one.</p>
@@ -343,7 +343,7 @@ export default function TeamsPage() {
           <div className="space-y-4">
             <FaqItem question="Is AI Workspace free for teams?" answer="Yes, each team member can use the core features for free. Every person installs their own Chrome extension and sets up their workspace. Team-wide shared libraries are on our roadmap." />
             <FaqItem question="How does each team member get the same setup?" answer="You can export your workspace structure and prompt library as a shareable setup guide. New hires follow it to replicate the team standard in minutes." />
-            <FaqItem question="Is company data kept private?" answer="Yes. Everything is stored locally in each person's browser. Nothing is sent to our servers. Your company IP, process docs, and proprietary prompts stay completely private." />
+            <FaqItem question="Is company data kept private?" answer="Yes. Workspaces, folders, prompts and notes are stored locally in each person's browser; only AI features you choose to use send content (via our server to OpenAI). Your company IP, process docs, and proprietary prompts stay completely private." />
             <FaqItem question="Can we use this for client-facing work?" answer="Absolutely. Create separate client workspaces per account. Your team members can all work in isolated client contexts with zero risk of cross-contamination." />
             <FaqItem question="What happens when a team member leaves?" answer="Their workspace structure can be exported and transferred. Institutional knowledge — prompts, frameworks, workflows — is preserved in the team's documented setup rather than lost with the person." />
           </div>

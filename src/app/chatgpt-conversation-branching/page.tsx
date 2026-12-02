@@ -62,11 +62,11 @@ const faqs = [
   },
   {
     q: "Is my conversation data sent anywhere to build the graph?",
-    a: "No. Tangent View stores branch data locally in your browser using IndexedDB. Nothing is uploaded — AI Workspace is fully local-first with zero telemetry.",
+    a: "No. Tangent View stores branch data locally in your browser using IndexedDB. The branch structure is not uploaded to our servers; AI-generated content in Tangent View is produced by sending the relevant messages through our server to OpenAI.",
   },
   {
     q: "Is Tangent View free?",
-    a: "Tangent View ships with AI Workspace, which is free to install with core features free forever. No account is required.",
+    a: "Tangent View ships with AI Workspace, which is free to install with core features free forever. No sign-up is required.",
   },
 ];
 
@@ -156,7 +156,7 @@ export default function ConversationBranchingPage() {
               </a>
             </div>
             <p className="text-xs text-slate-500">
-              4.5★ on Chrome Web Store • No account required • Updated June
+              4.5★ on Chrome Web Store • No sign-up required • Updated June
               2026
             </p>
 
@@ -259,8 +259,8 @@ export default function ConversationBranchingPage() {
               },
               {
                 icon: Shield,
-                title: "100% local",
-                body: "Branch data is stored in your browser via IndexedDB. Nothing leaves your device.",
+                title: "Stored locally",
+                body: "Branch data is stored in your browser via IndexedDB, not on our servers.",
               },
             ].map((item, i) => (
               <div

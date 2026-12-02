@@ -22,7 +22,7 @@ const pageUrl = "https://getaiworkspace.com/chatgpt-message-notes";
 export const metadata: Metadata = {
   title: "ChatGPT Message Notes: Pin a Note to Any Message | AI Workspace",
   description:
-    "Attach notes to any individual ChatGPT message — prompt or reply — and jump straight back to them from a Notes sidebar. Anchored, searchable, 100% local.",
+    "Attach notes to any individual ChatGPT message — prompt or reply — and jump straight back to them from a Notes sidebar. Anchored, searchable, stored locally.",
   keywords: [
     "ChatGPT notes",
     "annotate ChatGPT messages",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "ChatGPT Message Notes: Pin a Note to Any Message",
     description:
-      "Attach notes to any individual ChatGPT message and jump straight back to them from a Notes sidebar. Anchored, searchable, 100% local.",
+      "Attach notes to any individual ChatGPT message and jump straight back to them from a Notes sidebar. Anchored, searchable, stored locally.",
     url: pageUrl,
     siteName: "AI Workspace",
     locale: "en_US",
@@ -64,11 +64,11 @@ const faqs = [
   },
   {
     q: "Is my note data private?",
-    a: "Yes. Notes are stored 100% locally in your browser — they never leave your device. Adding and reading notes needs no server round-trip.",
+    a: "Yes. Notes are stored locally in your browser and are not uploaded to our servers. Adding and reading notes needs no server round-trip. Notes are not encrypted, so treat them like other browser data.",
   },
   {
     q: "Is it free?",
-    a: "Yes — message notes & bookmarks are included on the free plan (with a generous limit). Pro removes the limit for unlimited notes, alongside unlimited prompts, vaults, encrypted storage, and the rest of the Pro feature set.",
+    a: "Yes — message notes & bookmarks are included on the free plan (with a generous limit). Pro removes the limit for unlimited notes, alongside unlimited prompts, vaults, vault encryption, and the rest of the Pro feature set.",
   },
   {
     q: "Which platforms are supported?",
@@ -147,7 +147,7 @@ export default function MessageNotesPage() {
             <p className="text-lg leading-8 text-slate-400 mb-8 max-w-2xl mx-auto">
               Annotate the exact prompt or reply that matters — a to-do, a
               correction, a reminder — and jump straight back to it later from a
-              dedicated Notes sidebar. Anchored, organized, and 100% local.
+              dedicated Notes sidebar. Anchored, organized, and stored locally.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-4">
               <a
@@ -187,7 +187,7 @@ export default function MessageNotesPage() {
               note to any individual ChatGPT message. A small note button sits
               under each prompt and reply; your notes collect in a sidebar with
               ‘Current Chat’ and ‘All Notes’ tabs, and clicking one jumps you
-              straight back to the message it belongs to. Notes stay 100% local
+              straight back to the message it belongs to. Notes are stored locally
               in your browser.
             </p>
           </div>
@@ -270,8 +270,8 @@ export default function MessageNotesPage() {
               },
               {
                 icon: Lock,
-                title: "100% local & private",
-                body: "Notes are stored in your browser and never sent anywhere. No account required to use them.",
+                title: "Stored locally",
+                body: "Notes are stored in your browser, not on our servers. No sign-up required to use them.",
               },
             ].map((item, i) => (
               <div
@@ -326,12 +326,12 @@ export default function MessageNotesPage() {
         <div className="mx-auto max-w-4xl px-6 lg:px-8 text-center">
           <Shield className="w-10 h-10 text-cyan-400 mx-auto mb-4" />
           <h2 className="text-2xl font-bold text-white mb-3">
-            100% local by design
+            Local by design
           </h2>
           <p className="text-slate-400 max-w-2xl mx-auto m-0">
-            Your notes live in your browser and never leave your device. Like
-            folders, tags and highlights, Message Notes need no server — your
-            annotations stay private to you.
+            Your notes live in your browser and aren&apos;t uploaded to our
+            servers. Like folders, tags and highlights, Message Notes need no
+            server to work.
           </p>
         </div>
       </section>

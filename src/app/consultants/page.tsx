@@ -104,7 +104,7 @@ export default function ConsultantsPage() {
               { value: "1,000+", label: "Consultants" },
               { value: "50 min", label: "Saved per Engagement" },
               { value: "4\u00d7", label: "Faster Deliverables" },
-              { value: "100%", label: "Local & Private" },
+              { value: "Local", label: "First Storage" },
             ].map((stat, i) => (
               <div key={i}>
                 <div className="text-3xl md:text-4xl font-bold text-indigo-400 mb-1">{stat.value}</div>
@@ -274,7 +274,7 @@ export default function ConsultantsPage() {
             {[
               { avatar: "/images/people/person 1.png", name: "David", role: "Strategy Consultant, Big Four", quote: "I have my entire consulting toolkit saved as prompts. SWOT, Porter's Five Forces, stakeholder maps. I deploy any framework in seconds now instead of rebuilding from scratch." },
               { avatar: "/images/people/person 3.png", name: "Priya", role: "Independent Management Consultant", quote: "Client separation is the killer feature. I have 6 active engagements with zero risk of insight bleed. Every workspace is completely isolated. My clients would be horrified if they knew I used AI without this." },
-              { avatar: "/images/people/person 2.png", name: "Margaret", role: "Executive Coach & Advisor", quote: "The local storage was what sold me. My frameworks and client notes are proprietary. Knowing nothing is sent to any server was the deciding factor in switching from other tools." },
+              { avatar: "/images/people/person 2.png", name: "Margaret", role: "Executive Coach & Advisor", quote: "The local storage was what sold me. My frameworks and client notes are proprietary. Knowing my frameworks stay in my browser was the deciding factor in switching from other tools." },
             ].map((t, i) => (
               <div key={i} className="p-8 rounded-2xl bg-white/5 border border-white/10 flex flex-col">
                 <div className="flex items-center gap-1 mb-6">
@@ -314,7 +314,7 @@ export default function ConsultantsPage() {
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-indigo-900/30 via-black to-black pointer-events-none" />
         <div className="max-w-4xl mx-auto text-center relative z-10">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-900/30 border border-indigo-800 text-indigo-300 text-sm font-medium mb-8">
-            <span>Free to install \u2014 no account needed</span>
+            <span>Free to install \u2014 no sign-up needed</span>
           </div>
           <h2 className="text-4xl md:text-5xl font-bold mb-6">Ready for a Professional Upgrade?</h2>
           <p className="text-xl text-gray-400 mb-10 max-w-2xl mx-auto">1,000+ consultants already use it. Your IP stays local, your clients stay separate.</p>
@@ -342,7 +342,7 @@ export default function ConsultantsPage() {
           <h2 className="text-3xl font-bold mb-12 text-center">Frequently Asked Questions</h2>
           <div className="space-y-4">
             <FaqItem question="Is AI Workspace free for consultants?" answer="Yes, core features are free. Up to 3 workspaces, folders, framework prompt libraries, and instant search are included. A Pro plan gives you unlimited workspaces for multi-engagement practices." />
-            <FaqItem question="How is client data kept confidential?" answer="Everything is stored locally in your browser. Nothing is sent to our servers. You can also password-protect individual workspaces for the most sensitive client engagements." />
+            <FaqItem question="How is client data kept confidential?" answer="Your workspaces, folders, prompts and notes are stored locally in your browser; only AI features you choose to use send content (via our server to OpenAI). You can also lock the prompts, folders and tags of the most sensitive client engagements." />
             <FaqItem question="Can I build a library of my own frameworks?" answer="Yes. Save any prompt as a reusable template. Build your complete methodology as named prompts — SWOT, stakeholder maps, retrospectives — and deploy them with one click per engagement." />
             <FaqItem question="Is this suitable for solo practitioners vs firms?" answer="Both. Solo consultants use it to keep their entire practice organized. Firms have each team member set up their own client workspaces with shared prompt libraries on the roadmap." />
             <FaqItem question="Does it work alongside other consulting tools?" answer="Yes. AI Workspace enhances ChatGPT specifically. You can still use your regular tools — Notion, Miro, Excel — and use AI Workspace to run all your AI interactions with full organization." />

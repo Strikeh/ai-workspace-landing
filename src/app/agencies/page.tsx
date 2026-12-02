@@ -150,7 +150,7 @@ export default function AgenciesPage() {
               { value: "500+", label: "Agency Teams" },
               { value: "4×", label: "Faster Client Work" },
               { value: "Zero", label: "Context Bleed" },
-              { value: "100%", label: "Local & Private" },
+              { value: "Local", label: "First Storage" },
             ].map((stat, i) => (
               <div key={i}>
                 <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-1">
@@ -555,7 +555,7 @@ export default function AgenciesPage() {
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-blue-900/30 via-black to-black pointer-events-none" />
         <div className="max-w-4xl mx-auto text-center relative z-10">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-900/30 border border-blue-800 text-blue-300 text-sm font-medium mb-8">
-            <span>Free to install — no account needed</span>
+            <span>Free to install — no sign-up needed</span>
           </div>
           <h2 className="text-4xl md:text-5xl font-bold mb-6">
             Ready to Organize Your Clients?
@@ -604,7 +604,7 @@ export default function AgenciesPage() {
             />
             <FaqItem
               question="Is client data secure?"
-              answer="Absolutely. All your workspace data — folders, prompts, saved chats — is stored locally in your browser. Nothing is sent to our servers. Client data never leaves your machine."
+              answer="Absolutely. All your workspace data — folders, prompts, saved chats — is stored locally in your browser. Organising doesn't upload your chats; only AI features you choose to use send content (via our server to OpenAI). Optional Pro cloud sync covers names and folder mappings only."
             />
             <FaqItem
               question="Does it work with ChatGPT Teams or Enterprise?"

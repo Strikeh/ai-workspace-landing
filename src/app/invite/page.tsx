@@ -218,7 +218,7 @@ function InviteContent() {
                 icon: "🔒",
                 title: "Secure Encrypted Vaults",
                 description:
-                  "Keep your sensitive prompts safe with military-grade encryption",
+                  "Keep your sensitive prompts safe with AES-256 encryption",
               },
               {
                 icon: "📊",

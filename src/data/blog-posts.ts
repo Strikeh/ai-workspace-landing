@@ -247,7 +247,7 @@ For each, write a short heading, one sentence explaining what will appear here, 
               <td class="px-4 py-3">No</td>
             </tr>
             <tr class="border-t border-white/10">
-              <td class="px-4 py-3 font-semibold text-white">Encrypted workspaces</td>
+              <td class="px-4 py-3 font-semibold text-white">Encrypted vaults</td>
               <td class="px-4 py-3 text-cyan-400 font-semibold">AES-256 vaults</td>
               <td class="px-4 py-3">Not listed</td>
               <td class="px-4 py-3">Not listed (cloud data encrypted at rest)</td>
@@ -368,7 +368,7 @@ For each, write a short heading, one sentence explaining what will appear here, 
       </p>
 
       <p class="text-slate-300 mb-6">
-        AI Workspace is local-first with zero telemetry — and then goes one step further with <strong class="text-white">AES-256 encrypted vaults</strong> for sensitive workspaces, plus auto-lock. If your chats contain client contracts, medical notes or code you're not allowed to leak, "stored locally" is good; "stored locally <em>and encrypted</em>" is better. None of the others lists encrypted workspaces. (Full transparency: Pro AI features like the optimizer and Side Chat do send the text you choose to our backend to get an answer — your library and history don't.) More on why this matters in <a href="/blog/why-local-privacy-matters-for-ai" class="text-cyan-400 hover:text-cyan-300">why local privacy matters for AI</a>.
+        AI Workspace is local-first, with only anonymous, aggregated usage counts — and then goes one step further with <strong class="text-white">AES-256 encrypted vaults</strong> (Pro) that protect the prompts, folders and tags inside them, plus auto-lock. If your prompts reference client contracts, medical notes or code you're not allowed to leak, "stored locally" is good; "stored locally <em>and encrypted</em>" is better. None of the others lists encrypted vaults. (Full transparency: AI features like Summarize, the optimizer, Side Chat, Smart follow-ups, AI Tags and Tangent View send the content they need through our backend to OpenAI, and the extension registers your ChatGPT ID, email and name for licensing. Your library stays in your browser unless you turn on optional Pro sync, which covers names and folder mappings only.) More on why this matters in <a href="/blog/why-local-privacy-matters-for-ai" class="text-cyan-400 hover:text-cyan-300">why local privacy matters for AI</a>.
       </p>
 
       <p class="text-slate-300 mb-6">
@@ -449,7 +449,7 @@ For each, write a short heading, one sentence explaining what will appear here, 
       <ul class="text-slate-300 mb-8 space-y-3 list-disc pl-6">
         <li><strong class="text-white">Gemini:</strong> only AI Toolbox supports it.</li>
         <li><strong class="text-white">Audio and extras:</strong> Superpower has voice mode, audio export, an ad blocker and a prompt marketplace. We don't.</li>
-        <li><strong class="text-white">Cross-device sync:</strong> AI Toolbox syncs folders and prompts across devices; we're local-first by design.</li>
+        <li><strong class="text-white">Cross-device sync:</strong> AI Toolbox syncs folders and prompts across devices; we're local-first, and our optional Pro sync covers only workspace, folder and tag names plus folder mappings.</li>
         <li><strong class="text-white">Languages:</strong> GPT Master ships 14 interface languages and AI Toolbox 10; we speak English, Dutch and French.</li>
         <li><strong class="text-white">Platform reach of power features:</strong> our "/" prompt menu, optimizer and export currently run on ChatGPT; on Claude and Grok you get the prompt library sidebar and organization.</li>
       </ul>
@@ -829,7 +829,7 @@ For each, write a short heading, one sentence explaining what will appear here, 
         <li><strong class="text-white">Real templating.</strong> Not just placeholders — typed fields, defaults, and optional values.</li>
         <li><strong class="text-white">Automatic capture.</strong> Manual saving is a habit; automatic capture is a system.</li>
         <li><strong class="text-white">Export you control.</strong> JSON or CSV, on demand, without a support ticket.</li>
-        <li><strong class="text-white">Local-first storage.</strong> Prompts contain client names, strategy, and unreleased work. AI Workspace Pro keeps them on your machine with no telemetry, and encrypted vaults for the sensitive ones.</li>
+        <li><strong class="text-white">Local-first storage.</strong> Prompts contain client names, strategy, and unreleased work. AI Workspace Pro stores them locally in your browser, with encrypted vaults for the sensitive ones.</li>
         <li><strong class="text-white">Cross-platform coverage.</strong> A prompt written for ChatGPT usually works in Claude and Grok too; your library shouldn't be trapped in one of them.</li>
       </ul>
 
@@ -866,7 +866,7 @@ For each, write a short heading, one sentence explaining what will appear here, 
 
       <h3 class="text-xl font-bold text-white mt-8 mb-4">Are my saved prompts private?</h3>
       <p class="text-slate-300 mb-6">
-        In AI Workspace Pro they're stored locally on your device with no telemetry, and sensitive ones can live in an AES-256 encrypted vault. That matters more than it sounds: prompts routinely contain client names, internal strategy, and unpublished work.
+        In AI Workspace Pro they're stored locally in your browser — a prompt only leaves it when you send it to ChatGPT or run an AI feature like the Prompt Optimizer on it — and sensitive ones can live in an AES-256 encrypted vault. That matters more than it sounds: prompts routinely contain client names, internal strategy, and unpublished work.
       </p>
 
       <h2 class="text-2xl font-bold text-white mt-12 mb-6">Where to go from here</h2>
@@ -1077,7 +1077,7 @@ For each, write a short heading, one sentence explaining what will appear here, 
 
       <ul class="text-slate-300 mb-8 space-y-3 list-disc pl-6">
         <li><strong class="text-white">Isolated workspaces.</strong> Both competitors organize with folders inside one shared space. AI Workspace Pro gives each client or project its own workspace with complete context separation — the core idea in our <a href="/blog/chatgpt-workspaces-complete-guide" class="text-cyan-400 hover:text-cyan-300">ChatGPT workspaces guide</a>.</li>
-        <li><strong class="text-white">AES-256 encrypted vaults.</strong> Neither competitor lists workspace encryption. If your chats contain client data, that's not a nice-to-have.</li>
+        <li><strong class="text-white">AES-256 encrypted vaults.</strong> Neither competitor lists encrypted vaults. If your prompts, folders and tags contain client names or data, that's not a nice-to-have.</li>
         <li><strong class="text-white">Multi-AI at one price.</strong> ChatGPT, Claude, and Grok are covered by every AI Workspace Pro plan. Superpower is ChatGPT-only; Toolbox supports four platforms but bills them separately.</li>
         <li><strong class="text-white">Performance tools.</strong> Thread trimming, a conversation outline, and Tangent View for branch visualization keep long conversations usable — the area both competitors leave untouched.</li>
       </ul>
@@ -1219,7 +1219,7 @@ For each, write a short heading, one sentence explaining what will appear here, 
       <h3 class="text-xl font-bold text-white mt-8 mb-4">1. Isolate contexts before you delegate</h3>
 
       <p class="text-slate-300 mb-6">
-        Give every client and project a hard boundary, so agent runs — and their output — never bleed into each other. This is the core idea behind <a href="/blog/chatgpt-workspaces-complete-guide" class="text-cyan-400 hover:text-cyan-300">ChatGPT workspaces</a>: complete context isolation instead of a single shared history. In AI Workspace Pro, each workspace has its own conversations, prompts, and notes, and sensitive client workspaces can be locked with AES-256 encryption.
+        Give every client and project a hard boundary, so agent runs — and their output — never bleed into each other. This is the core idea behind <a href="/blog/chatgpt-workspaces-complete-guide" class="text-cyan-400 hover:text-cyan-300">ChatGPT workspaces</a>: complete context isolation instead of a single shared history. In AI Workspace Pro, each workspace has its own conversations, prompts, and notes, and an AES-256 encrypted vault (Pro) can lock the prompts, folders and tags of sensitive clients.
       </p>
 
       <h3 class="text-xl font-bold text-white mt-8 mb-4">2. Turn your best requests into a reusable library</h3>
@@ -1252,7 +1252,7 @@ For each, write a short heading, one sentence explaining what will appear here, 
       </p>
 
       <p class="text-slate-300 mb-6">
-        But two gaps remain. First, OpenAI's tools only organize ChatGPT — if you also run Claude or Grok, your work is still scattered across sidebars. Second, everything lives on OpenAI's servers under one account, with no hard isolation between clients and no local, encrypted option for confidential work. Worth mentioning: those are the two things a local-first extension is structurally better placed to solve, which is why AI Workspace Pro stores everything on your device with zero telemetry.
+        But two gaps remain. First, OpenAI's tools only organize ChatGPT — if you also run Claude or Grok, your work is still scattered across sidebars. Second, everything lives on OpenAI's servers under one account, with no hard isolation between clients and no local, encrypted option for confidential work. Worth mentioning: those are the two things a local-first extension is structurally better placed to solve, which is why AI Workspace Pro keeps your organization stored locally in your browser, with only anonymous, aggregated usage counts.
       </p>
 
       <h2 class="text-2xl font-bold text-white mt-12 mb-6">FAQ</h2>
@@ -1315,7 +1315,7 @@ For each, write a short heading, one sentence explaining what will appear here, 
       <div class="my-10 p-6 bg-gradient-to-br from-cyan-500/10 to-blue-600/10 border border-cyan-500/30 rounded-xl">
         <h3 class="text-2xl font-bold text-white mb-3">TL;DR</h3>
         <p class="text-slate-300 m-0">
-          A ChatGPT extension is only as safe as its data handling. The two questions that matter most are: (1) does it send your conversations to its own servers, and (2) can you use it without an account? Cloud-synced extensions trade convenience for a copy of your data living somewhere you do not control. A <a href="/superpower-chatgpt-alternative" class="text-cyan-400 hover:text-cyan-300">local-first alternative like AI Workspace</a> keeps everything on your device, with optional AES-256 encryption and zero telemetry.
+          A ChatGPT extension is only as safe as its data handling. The two questions that matter most are: (1) does it send your conversations to its own servers, and (2) what does it collect about you and your usage? Cloud-synced extensions trade convenience for a copy of your data living somewhere you do not control. A <a href="/superpower-chatgpt-alternative" class="text-cyan-400 hover:text-cyan-300">local-first alternative like AI Workspace</a> stores your organization locally in your browser, with optional AES-256 encrypted vaults and only anonymous, aggregated usage counts.
         </p>
       </div>
 
@@ -1331,7 +1331,7 @@ For each, write a short heading, one sentence explaining what will appear here, 
 
       <ul class="text-slate-300 mb-8 space-y-3 list-disc pl-6">
         <li><strong class="text-white">Cloud-synced:</strong> your conversations, prompts, and settings are uploaded to the extension provider's servers so they can sync across devices. Convenient — but it means a second copy of your AI data exists outside your browser.</li>
-        <li><strong class="text-white">Local-first:</strong> everything is stored in your own browser using local storage. Nothing is uploaded, there is no account, and no third party holds a copy of your chats.</li>
+        <li><strong class="text-white">Local-first:</strong> your data is stored in your own browser using local storage by default. Uploads are limited to optional sync or features you choose to run, rather than a standing copy of your chats on someone else's server.</li>
       </ul>
 
       <h2 class="text-2xl font-bold text-white mt-12 mb-6">Is Superpower ChatGPT safe?</h2>
@@ -1355,18 +1355,19 @@ For each, write a short heading, one sentence explaining what will appear here, 
       <h2 class="text-2xl font-bold text-white mt-12 mb-6">The local-first alternative: how AI Workspace handles this</h2>
 
       <p class="text-slate-300 mb-6">
-        AI Workspace was built around a single principle: your AI conversations should never have to leave your device to be organized. Concretely, that means:
+        AI Workspace was built around a single principle: your AI conversations shouldn't have to leave your device to be organized. Concretely, that means:
       </p>
 
       <ul class="text-slate-300 mb-8 space-y-3 list-disc pl-6">
-        <li><strong class="text-white">100% local storage</strong> — your chats, prompts, and notes live in your browser, not on our servers.</li>
-        <li><strong class="text-white">No account required</strong> — there is nothing to sign up for and no profile of you to leak.</li>
-        <li><strong class="text-white">Optional AES-256 encryption</strong> on your workspaces, with the keys staying on your device.</li>
-        <li><strong class="text-white">Zero telemetry</strong> — we do not phone home with usage data about your conversations.</li>
+        <li><strong class="text-white">Local storage by default</strong> — your folders, prompts, notes and highlights live in your browser. Optional cloud sync (Pro, off by default) covers only workspace, folder and tag names plus folder mappings.</li>
+        <li><strong class="text-white">No sign-up form</strong> — but the extension does register your ChatGPT ID, email and name with our backend for licensing.</li>
+        <li><strong class="text-white">Optional AES-256 encrypted vaults</strong> (Pro) for the prompts, folders and tags inside them, with the keys staying on your device.</li>
+        <li><strong class="text-white">Anonymous usage counts only</strong> — aggregated feature-usage counts (on by default), not the content of your conversations.</li>
+        <li><strong class="text-white">AI features use a server</strong> — Summarize, Prompt Optimizer, Side Chat, Smart follow-ups, AI Tags and Tangent View send the content they need through our server to OpenAI.</li>
       </ul>
 
       <p class="text-slate-300 mb-6">
-        You still get the full feature set you would expect from a power-user extension — workspaces, folders, a prompt library, persistent highlights, thread trimming, an image gallery, notes, and exports across ChatGPT, Claude, and Grok. The privacy is the part you do not have to think about. For a side-by-side breakdown, see our <a href="/blog/ai-workspace-vs-superpower-chatgpt-workspaces" class="text-cyan-400 hover:text-cyan-300">AI Workspace vs Superpower ChatGPT comparison</a> or the dedicated <a href="/superpower-chatgpt-alternative" class="text-cyan-400 hover:text-cyan-300">Superpower ChatGPT alternative</a> page.
+        You still get the full feature set you would expect from a power-user extension — workspaces, folders, a prompt library, persistent highlights, thread trimming, an image gallery, notes, and exports across ChatGPT, Claude, and Grok. The privacy model is simple enough to check for yourself. For a side-by-side breakdown, see our <a href="/blog/ai-workspace-vs-superpower-chatgpt-workspaces" class="text-cyan-400 hover:text-cyan-300">AI Workspace vs Superpower ChatGPT comparison</a> or the dedicated <a href="/superpower-chatgpt-alternative" class="text-cyan-400 hover:text-cyan-300">Superpower ChatGPT alternative</a> page.
       </p>
 
       <div class="rounded-2xl border border-cyan-500/20 bg-cyan-500/10 p-6 mb-8">
@@ -1382,8 +1383,8 @@ For each, write a short heading, one sentence explaining what will appear here, 
       </p>
 
       <div class="my-10 p-6 bg-gradient-to-br from-cyan-500/10 to-blue-600/10 border border-cyan-500/30 rounded-xl text-center">
-        <h3 class="text-2xl font-bold text-white mb-3">Keep your ChatGPT data on your device</h3>
-        <p class="text-slate-300 mb-6">Install AI Workspace free — no account, no cloud sync, no telemetry.</p>
+        <h3 class="text-2xl font-bold text-white mb-3">Keep your ChatGPT organization local-first</h3>
+        <p class="text-slate-300 mb-6">Install AI Workspace free — no sign-up, stored locally in your browser, sync optional.</p>
         <a href="https://chromewebstore.google.com/detail/aiworkspace-pro/mngeddjcngpcdakdhfcbaefeonmmeomg" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 px-8 py-4 text-base font-bold text-white no-underline">Add to Chrome - Free</a>
       </div>
     `,
@@ -1515,25 +1516,25 @@ For each, write a short heading, one sentence explaining what will appear here, 
       <h2 class="text-2xl font-bold text-white mt-12 mb-6">AES-256 Encryption and Local-First Storage: Privacy as Architecture</h2>
 
       <p class="text-slate-300 mb-6">
-        For consultants and agencies, workspace isolation isn't just about organization — it's about client confidentiality. AI Workspace Pro uses AES-256 encryption for workspace vaults and implements a local-first storage model: your data stays on your device, not in a third-party cloud. The Chrome Web Store listing explicitly states that the developer does not collect or use your data. <a href="https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-2024" target="_blank" rel="noopener noreferrer">McKinsey's 2024 AI report shows 65% of organizations are already using generative AI regularly</a> — and data governance concerns are consistently cited as the top barrier to broader adoption.
+        For consultants and agencies, workspace isolation isn't just about organization — it's about client confidentiality. AI Workspace Pro's encrypted vaults protect the prompts, folders and tags inside them with AES-256-GCM, and the extension uses a local-first storage model: your organization is stored locally in your browser, and cloud sync is optional (Pro, off by default) and covers only names and folder mappings. <a href="https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-2024" target="_blank" rel="noopener noreferrer">McKinsey's 2024 AI report shows 65% of organizations are already using generative AI regularly</a> — and data governance concerns are consistently cited as the top barrier to broader adoption.
       </p>
 
       <p class="text-slate-300 mb-6">
-        Zero telemetry means your prompts, conversations, and notes never leave your machine to be processed by the extension's infrastructure. This is structurally different from cloud-synced tools where your data passes through external servers. AES-256 is the same encryption standard used by financial institutions and government agencies — not marketing language for "password-protected."
+        Local-first means the extension doesn't need your prompts, conversations, and notes on its servers to organize them. The exceptions are explicit: AI features (Summarize, Prompt Optimizer, Side Chat, Smart follow-ups, AI Tags, Tangent View) send the content they need through our server to OpenAI, and usage telemetry is limited to anonymous, aggregated counts. That's structurally different from tools that sync your whole library through their servers. AES-256 is the same encryption standard used by financial institutions and government agencies — not marketing language for "password-protected."
       </p>
 
       <div class="rounded-2xl border border-emerald-500/20 bg-emerald-500/10 p-6 mb-8">
         <p class="text-slate-300 m-0">
-          <strong class="text-emerald-400">Privacy architecture checklist:</strong> Local-first storage + AES-256 encryption + zero telemetry = your client conversations stay on your machine. This is the configuration professionals should require before using any AI extension with sensitive client data.
+          <strong class="text-emerald-400">Privacy architecture checklist:</strong> Local-first storage + AES-256 encrypted vaults + anonymous-only usage counts + a clear list of which features use a server. This is the configuration professionals should look for before using any AI extension with sensitive client data.
         </p>
       </div>
 
       <p class="text-slate-300 mb-8">
-        <!-- [UNIQUE INSIGHT] --> Most AI productivity extensions make no explicit data-handling commitment in their Chrome Web Store listing. AI Workspace Pro's explicit "does not collect or use data" disclosure is a meaningful compliance signal — especially for regulated industries where AI conversation logging could create liability.
+        <!-- [UNIQUE INSIGHT] --> Most AI productivity extensions don't spell out which features send data to a server. Ask that question of every tool you install — including ours: our <a href="/privacy" class="text-cyan-400 hover:text-cyan-300">privacy policy</a> lists what we store and send. That clarity matters most in regulated industries, where AI conversation logging could create liability.
       </p>
 
       <p class="text-slate-300 mb-8">
-        AI Workspace Pro's privacy model combines AES-256 encrypted workspace vaults with local-first storage and zero telemetry — meaning conversation data never passes through external servers. This architecture makes it one of the few ChatGPT Chrome extensions suitable for professionals handling sensitive or confidential client work, where third-party cloud storage of AI conversations would create compliance risk.
+        AI Workspace Pro's privacy model combines AES-256 encrypted vaults with local-first storage and only anonymous, aggregated usage counts — conversation content goes through our server only when you run an AI feature on it. This architecture makes it a strong fit for professionals handling sensitive or confidential client work, where third-party cloud storage of AI conversations would create compliance risk.
       </p>
 
       <h2 class="text-2xl font-bold text-white mt-12 mb-6">Tangent View: Visualizing Where Your Conversations Branch</h2>
@@ -1634,7 +1635,7 @@ For each, write a short heading, one sentence explaining what will appear here, 
 
         <div class="border border-white/10 rounded-xl p-6">
           <h3 class="text-lg font-bold text-white mt-0 mb-3">Is my data safe with a ChatGPT workspace extension?</h3>
-          <p class="text-slate-300 m-0">AI Workspace Pro uses 100% local-first storage, AES-256 encryption, and zero telemetry — your conversation data stays on your device and is never sent to or stored by the extension's servers. The Chrome Web Store listing explicitly states the developer does not collect or use your data, which is a meaningful compliance signal for professionals handling confidential client work.</p>
+          <p class="text-slate-300 m-0">AI Workspace Pro is local-first: your folders, workspaces, tags, notes and highlights are stored locally in your browser, and optional cloud sync (Pro, off by default) covers only names and folder mappings. Encrypted vaults (Pro) protect the prompts, folders and tags inside them with AES-256-GCM. Telemetry is limited to anonymous, aggregated usage counts (on by default), the extension registers your ChatGPT ID, email and name for licensing, and AI features like Summarize, Prompt Optimizer and Side Chat send the content they need through our server to OpenAI.</p>
         </div>
 
         <div class="border border-white/10 rounded-xl p-6">
@@ -1656,7 +1657,7 @@ For each, write a short heading, one sentence explaining what will appear here, 
       <h2 class="text-2xl font-bold text-white mt-12 mb-6">Start With Isolation, Build Everything Else From There</h2>
 
       <p class="text-slate-300 mb-6">
-        The most important decision in setting up a ChatGPT workspace system is the first one: whether to treat isolation as the foundation or as a later add-on. If you start with isolated workspaces and build your folder structure, tags, and prompts inside them, every other feature compounds correctly. Your search stays relevant. Your prompts stay context-appropriate. Tangent View graphs stay scoped to the right project. Your encrypted vaults cover the right conversations.
+        The most important decision in setting up a ChatGPT workspace system is the first one: whether to treat isolation as the foundation or as a later add-on. If you start with isolated workspaces and build your folder structure, tags, and prompts inside them, every other feature compounds correctly. Your search stays relevant. Your prompts stay context-appropriate. Tangent View graphs stay scoped to the right project. Your encrypted vaults cover the right prompts and folders.
       </p>
 
       <p class="text-slate-300 mb-6">
@@ -1751,7 +1752,7 @@ For each, write a short heading, one sentence explaining what will appear here, 
         <div class="rounded-xl border border-cyan-500/30 bg-cyan-500/10 p-6">
           <h3 class="text-xl font-bold text-white mt-0 mb-3">1. AI Workspace Pro</h3>
           <p class="text-slate-300 mb-3">Best for people who want a <strong class="text-white">ChatGPT workspace extension</strong> for serious prompt management, notes, folders, and project-based organization.</p>
-          <p class="text-slate-400 m-0">Standout angle: strong context separation, prompt chains, local search, image tagging, and a Chrome Web Store privacy disclosure that says the developer does not collect or use your data.</p>
+          <p class="text-slate-400 m-0">Standout angle: strong context separation, prompt chains, local search, image tagging, and local-first storage with optional AES-256 encrypted vaults.</p>
         </div>
 
         <div class="rounded-xl border border-white/10 bg-slate-800/40 p-6">
@@ -1807,7 +1808,7 @@ For each, write a short heading, one sentence explaining what will appear here, 
             <li>Prompt library access from the input box with slash-command style retrieval</li>
             <li>Prompt chains for multi-step workflows</li>
             <li>Notes, tags, folders, and image organization in the same environment</li>
-            <li>Privacy-first positioning with a no-data-collection disclosure on the Chrome Web Store listing</li>
+            <li>Local-first storage, with optional sync and encrypted vaults on Pro</li>
           </ul>
         </div>
         <div class="bg-slate-800/40 border border-cyan-500/20 rounded-xl p-6">
@@ -1870,7 +1871,7 @@ For each, write a short heading, one sentence explaining what will appear here, 
           <ul class="space-y-3 text-slate-300 list-disc pl-5 m-0">
             <li>A <strong class="text-white">ChatGPT extension for multiple projects or clients</strong></li>
             <li>A <strong class="text-white">ChatGPT folders and prompt library extension</strong></li>
-            <li>A privacy-first setup with local organization and notes</li>
+            <li>A local-first setup for organization and notes</li>
             <li>A stronger system for repeatable workflows inside ChatGPT</li>
           </ul>
         </div>
@@ -2186,7 +2187,7 @@ For each, write a short heading, one sentence explaining what will appear here, 
         <li class="flex items-start"><span class="mr-3 text-xl">🗂️</span> <span><strong>Conversations</strong> – Only see chats relevant to this context</span></li>
         <li class="flex items-start"><span class="mr-3 text-xl">📁</span> <span><strong>Folders</strong> – Organize without mixing client A and client B</span></li>
         <li class="flex items-start"><span class="mr-3 text-xl">🏷️</span> <span><strong>Tags</strong> – Tag systems that make sense per workspace</span></li>
-        <li class="flex items-start"><span class="mr-3 text-xl">🔒</span> <span><strong>Optional encryption</strong> – Lock sensitive workspaces with passwords</span></li>
+        <li class="flex items-start"><span class="mr-3 text-xl">🔒</span> <span><strong>Optional encrypted vaults</strong> – Password-protect the prompts, folders and tags of sensitive workspaces</span></li>
       </ul>
 
       <div class="my-10 bg-slate-800/30 p-8 rounded-xl border border-white/10">
@@ -2372,7 +2373,7 @@ For each, write a short heading, one sentence explaining what will appear here, 
             If you work with confidential information:
           </p>
           <ul class="text-sm text-slate-400 space-y-1 list-disc pl-5">
-            <li><strong>Legal:</strong> Keep each case in its own encrypted workspace</li>
+            <li><strong>Legal:</strong> Keep each case in its own workspace, with an encrypted vault for its prompts</li>
             <li><strong>Healthcare:</strong> Separate patient research (anonymized) by project</li>
             <li><strong>Finance:</strong> Isolate client portfolios and research</li>
           </ul>
@@ -2438,11 +2439,11 @@ For each, write a short heading, one sentence explaining what will appear here, 
         <div class="bg-gradient-to-br from-cyan-500/5 to-blue-600/5 border border-cyan-500/20 p-6 rounded-xl">
           <h3 class="text-xl font-bold text-cyan-400 mb-4">AI Workspace Privacy</h3>
           <ul class="text-sm text-slate-300 space-y-3 list-none pl-0">
-            <li class="flex items-start"><span class="mr-2">🔒</span> <span><strong>100% local-first:</strong> All data stored in your browser by default</span></li>
-            <li class="flex items-start"><span class="mr-2">☁️</span> <span><strong>Optional cloud sync:</strong> Enable if you want cross-device access</span></li>
-            <li class="flex items-start"><span class="mr-2">🔐</span> <span><strong>Encrypted vaults:</strong> Password-protect sensitive workspaces</span></li>
-            <li class="flex items-start"><span class="mr-2">🚫</span> <span><strong>Zero telemetry:</strong> No tracking, no analytics</span></li>
-            <li class="flex items-start"><span class="mr-2">🇪🇺</span> <span><strong>GDPR compliant:</strong> Data ownership stays with you</span></li>
+            <li class="flex items-start"><span class="mr-2">🔒</span> <span><strong>Local-first:</strong> Your organization is stored in your browser by default</span></li>
+            <li class="flex items-start"><span class="mr-2">☁️</span> <span><strong>Optional cloud sync (Pro):</strong> Off by default; syncs names and folder mappings only</span></li>
+            <li class="flex items-start"><span class="mr-2">🔐</span> <span><strong>Encrypted vaults:</strong> AES-256 for the prompts, folders and tags inside them</span></li>
+            <li class="flex items-start"><span class="mr-2">🚫</span> <span><strong>Minimal telemetry:</strong> Anonymous, aggregated usage counts only</span></li>
+            <li class="flex items-start"><span class="mr-2">🇪🇺</span> <span><strong>Your data:</strong> Export it any time; the privacy policy lists what we process</span></li>
           </ul>
         </div>
 
@@ -2459,7 +2460,7 @@ For each, write a short heading, one sentence explaining what will appear here, 
       </div>
 
       <p class="text-slate-400 text-sm mb-12 italic">
-        💡 Both extensions are safe to use. Neither sends your ChatGPT conversations to third-party servers without explicit opt-in (cloud sync).
+        💡 Both extensions are safe to use. Both store data in your browser by default and make cloud sync opt-in. In AI Workspace, AI features you choose to run (like Summarize or Side Chat) send the content they need through our server to OpenAI.
       </p>
 
       <h2 class="text-3xl font-bold text-white mt-16 mb-8">Pricing Comparison</h2>
@@ -3027,7 +3028,7 @@ For each, write a short heading, one sentence explaining what will appear here, 
 
       <h2 class="text-2xl font-bold text-white mt-12 mb-6">Privacy First</h2>
       <p class="text-slate-300 mb-6">
-        Just like all our features, your highlights are stored <strong>locally in your browser</strong>. They are never sent to our servers or third parties. Your data remains strictly yours.
+        Your highlights are stored <strong>locally in your browser</strong>. They aren't synced or sent to our servers or third parties, so your highlights stay yours.
       </p>
 
       <hr class="border-white/10 my-12" />
@@ -3206,7 +3207,7 @@ For each, write a short heading, one sentence explaining what will appear here, 
         </div>
         <div>
           <dt class="font-bold text-white mb-2">Q: Is my conversation data sent to any servers?</dt>
-          <dd class="text-slate-400 pl-4 border-l-2 border-slate-700">A: No, Reference Chat works entirely locally. Your conversations are never sent to external servers.</dd>
+          <dd class="text-slate-400 pl-4 border-l-2 border-slate-700">A: No, Reference Chat runs locally in your browser. The extension doesn't send the referenced conversation to our servers; it only goes to ChatGPT as part of the message you send.</dd>
         </div>
       </dl>
     `,
@@ -3433,8 +3434,8 @@ For each, write a short heading, one sentence explaining what will appear here, 
         </div>
         <div class="bg-slate-800/50 p-6 rounded-xl border border-white/10">
           <div class="text-3xl mb-3">🔒</div>
-          <h4 class="text-cyan-400 font-bold mt-0 mb-2">100% Private</h4>
-          <p class="text-slate-400 text-sm m-0">Images stored locally in your browser. No external servers, no privacy risks.</p>
+          <h4 class="text-cyan-400 font-bold mt-0 mb-2">Stored Locally</h4>
+          <p class="text-slate-400 text-sm m-0">Your gallery index is stored locally in your browser, not on our servers.</p>
         </div>
       </div>
 
@@ -4080,10 +4081,10 @@ For each, write a short heading, one sentence explaining what will appear here, 
         <h4 class="text-white font-bold mt-0 mb-3">🔒 Security Option: Encrypt Your Workspace <span class="text-xs bg-purple-500/30 text-purple-300 px-2 py-0.5 rounded ml-2">PRO</span></h4>
         <p class="text-slate-300 mb-4">For sensitive projects, enable encryption:</p>
         <ul class="space-y-2 text-slate-300 mb-4">
-          <li class="flex gap-2"><span class="text-purple-400">•</span> All prompts are encrypted locally on your device</li>
+          <li class="flex gap-2"><span class="text-purple-400">•</span> Prompts, folders and tags in the vault are encrypted locally on your device (AES-256-GCM)</li>
           <li class="flex gap-2"><span class="text-purple-400">•</span> Password required to access the workspace</li>
           <li class="flex gap-2"><span class="text-purple-400">•</span> Auto-locks after 15 minutes of inactivity</li>
-          <li class="flex gap-2"><span class="text-purple-400">•</span> 100% local encryption — never sent to any server</li>
+          <li class="flex gap-2"><span class="text-purple-400">•</span> Encryption happens locally, and vaults are excluded from cloud sync</li>
         </ul>
         <div class="bg-red-500/10 border border-red-500/20 rounded-lg p-3">
           <p class="text-red-300 text-sm m-0"><strong>⚠️ Important:</strong> Choose a strong, memorable password. There's no password recovery option!</p>
@@ -4727,13 +4728,13 @@ For each, write a short heading, one sentence explaining what will appear here, 
 
       <h2>🚀 Complete Cross-Device Cloud Sync</h2>
       <p><strong>Your AI workspace, everywhere you go.</strong></p>
-      <p>We've built a comprehensive cloud sync system that keeps your entire AI workspace synchronized across all your devices. Whether you're on your desktop at work, laptop at home, or switching between browsers — your organization stays perfect.</p>
+      <p>We've built an opt-in cloud sync system (Pro) that keeps your workspace organization synchronized across all your devices. Whether you're on your desktop at work, laptop at home, or switching between browsers — your organization stays perfect.</p>
 
       <img src="/images/blog/cloud-sync-devices.png" alt="Cloud Sync across multiple devices" class="max-w-[85%] mx-auto rounded-xl border border-white/10 shadow-2xl my-8" />
 
       <h3>What Syncs Automatically</h3>
       <ul>
-        <li>✅ <strong>Vaults</strong> — Your workspace containers sync instantly</li>
+        <li>✅ <strong>Workspaces</strong> — Your workspace containers sync instantly (encrypted vaults stay local)</li>
         <li>✅ <strong>Folders & Categories</strong> — Hierarchical organization preserved</li>
         <li>✅ <strong>Chat Assignments</strong> — Which chats belong to which folders</li>
         <li>✅ <strong>Tags</strong> — Custom tags with colors sync across devices</li>
@@ -4744,7 +4745,7 @@ For each, write a short heading, one sentence explaining what will appear here, 
       <div class="bg-slate-800/50 border-l-4 border-cyan-500 p-6 my-8 rounded-r-xl">
         <h4 class="text-cyan-400 font-bold text-lg mb-2 mt-0">🔒 Privacy First</h4>
         <p class="text-slate-300 m-0">
-          Only metadata syncs — <strong>never your actual conversations</strong>. Your chat content stays on the AI platform where it belongs. We sync the organization layer, not your data.
+          Only names, folder mappings and chat flags sync — <strong>not your actual conversations</strong>. Your chat content stays on the AI platform where it belongs. We sync the organization layer, not your data.
         </p>
       </div>
 
@@ -5099,7 +5100,7 @@ For each, write a short heading, one sentence explaining what will appear here, 
       <h2>Privacy & Data Security</h2>
       <p>Thread trimming is designed with privacy as a core principle:</p>
       <ul>
-        <li>✅ <strong>No Data Collection:</strong> Messages are hidden client-side; nothing is sent to our servers</li>
+        <li>✅ <strong>Runs Locally:</strong> Messages are hidden client-side; trimming sends nothing to our servers</li>
         <li>✅ <strong>No External Dependencies:</strong> Pure JavaScript with no third-party libraries</li>
         <li>✅ <strong>Fully Reversible:</strong> "Show All" instantly restores every message</li>
         <li>✅ <strong>No Message Deletion:</strong> Hidden messages remain in memory and can be re-rendered instantly</li>
@@ -5657,15 +5658,15 @@ For each, write a short heading, one sentence explaining what will appear here, 
         <li><strong>Latency:</strong> sending data back and forth adds unnecessary delay.</li>
       </ul>
 
-      <h2>The AI Workspace Approach: 100% Local</h2>
+      <h2>The AI Workspace Approach: Local-First</h2>
       <p>AI Workspace takes a different approach. We believe your data belongs to you. That's why we built our extension with a "Local-First" architecture.</p>
-      <p>When you save a prompt, organize a folder, or search your history in AI Workspace, everything happens directly on your device. Your data is stored in your browser's local storage (IndexedDB), encrypted and secure.</p>
+      <p>When you save a prompt, organize a folder, or search your history in AI Workspace, everything happens directly on your device. Your data is stored in your browser's local storage (IndexedDB), and sensitive prompts can live in an AES-256 encrypted vault.</p>
 
       <img src="/images/blog/privacy-shield-concept.png" alt="3D illustration of a digital shield protecting data on a laptop" class="max-w-[85%] mx-auto rounded-xl border border-white/10 shadow-2xl my-8" />
 
       <h2>Benefits of Local Storage</h2>
       <ol>
-        <li><strong>Security:</strong> Your sensitive prompts never leave your machine (except to go directly to OpenAI/Anthropic when you execute them).</li>
+        <li><strong>Security:</strong> Your sensitive prompts stay on your machine unless you send them to the AI yourself, or run an AI feature like the Prompt Optimizer (which goes through our server to OpenAI).</li>
         <li><strong>Speed:</strong> Instant search and retrieval without waiting for server responses.</li>
         <li><strong>Ownership:</strong> You can export your entire workspace as a JSON file at any time. You are not locked in.</li>
       </ol>
@@ -8704,7 +8705,7 @@ For each, write a short heading, one sentence explaining what will appear here, 
       </p>
 
       <blockquote class="mb-10">
-        <strong class="text-white">TL;DR:</strong> A ChatGPT prompt library is a single organized home for your reusable prompts — tagged, foldered, and instantly searchable. Build it in five steps: audit what you already use, group prompts by the job they do, convert winners into variable-driven templates, make retrieval one keystroke (slash access), then pin your top prompts and prune dead ones. AI Workspace Pro gives you a 200+ capacity prompt library with quick "/" insertion, pinned favorites, and {{variable}} templates — all stored locally with zero telemetry.
+        <strong class="text-white">TL;DR:</strong> A ChatGPT prompt library is a single organized home for your reusable prompts — tagged, foldered, and instantly searchable. Build it in five steps: audit what you already use, group prompts by the job they do, convert winners into variable-driven templates, make retrieval one keystroke (slash access), then pin your top prompts and prune dead ones. AI Workspace Pro gives you a 200+ capacity prompt library with quick "/" insertion, pinned favorites, and {{variable}} templates — all stored locally in your browser.
       </blockquote>
 
       <h2 class="text-2xl font-bold text-white mt-12 mb-6">What Is a ChatGPT Prompt Library?</h2>
@@ -8835,7 +8836,7 @@ For each, write a short heading, one sentence explaining what will appear here, 
 
         <div class="border border-white/10 rounded-xl p-6">
           <h3 class="text-lg font-bold text-white mt-0 mb-3">Is my prompt library private?</h3>
-          <p class="text-slate-300 m-0">With AI Workspace Pro, your prompt library is stored locally in your browser with zero telemetry — nothing is sent to external servers. The Chrome Web Store listing carries a 4.5★ rating, and the extension is built local-first specifically so professionals can store sensitive, client-related prompts without them leaving the device.</p>
+          <p class="text-slate-300 m-0">With AI Workspace Pro, your prompt library is stored locally in your browser and isn't synced to our servers; a prompt only leaves the device when you send it to the AI or run an AI feature like the Prompt Optimizer on it. Sensitive prompts can also live in an AES-256 encrypted vault (Pro). The Chrome Web Store listing carries a 4.5★ rating, and the extension is built local-first so professionals can keep sensitive, client-related prompts on their own machine.</p>
         </div>
       </div>
 

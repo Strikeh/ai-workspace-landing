@@ -170,7 +170,7 @@ export default function CreatorsPage() {
               { value: "2,000+", label: "Active Creators" },
               { value: "47 min", label: "Saved per Day" },
               { value: "10×", label: "Faster Content Flow" },
-              { value: "100%", label: "Local & Private" },
+              { value: "Local", label: "First Storage" },
             ].map((stat, i) => (
               <div key={i}>
                 <div className="text-3xl md:text-4xl font-bold text-pink-400 mb-1">
@@ -624,7 +624,7 @@ export default function CreatorsPage() {
         <div className="max-w-4xl mx-auto text-center relative z-10">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-pink-900/30 border border-pink-800 text-pink-300 text-sm font-medium mb-8">
             <Zap className="w-4 h-4" />
-            <span>Free to install — no account needed</span>
+            <span>Free to install — no sign-up needed</span>
           </div>
           <h2 className="text-4xl md:text-5xl font-bold mb-6">
             Ready to Build Your
@@ -650,7 +650,7 @@ export default function CreatorsPage() {
             </Link>
           </div>
           <p className="text-sm text-gray-600 mt-6">
-            No sign-up. No sync to cloud. Works 100% on your device.
+            No sign-up form. Local-first, with cloud sync optional.
           </p>
         </div>
       </section>
@@ -668,7 +668,7 @@ export default function CreatorsPage() {
             />
             <FaqItem
               question="Is my content secure?"
-              answer="Absolutely. All your data is stored locally on your device — we never send your scripts, ideas, or drafts to any server. Your content belongs only to you."
+              answer="Absolutely. Your folders, prompts and notes are stored locally on your device. Your scripts and drafts are only sent anywhere if you use an AI feature on them (via our server to OpenAI). Your content belongs to you."
             />
             <FaqItem
               question="Does it work with my existing ChatGPT chats?"

@@ -57,7 +57,7 @@ export default function PrivacyPage() {
           className="text-sm mb-12"
           style={{ color: "var(--color-text-muted)" }}
         >
-          Last updated: March 30, 2026
+          Last updated: December 2, 2026
         </p>
 
         <div className="prose prose-invert max-w-none space-y-8">
@@ -146,6 +146,14 @@ export default function PrivacyPage() {
                     to keep you signed in and verify your account status
                   </li>
                 </ul>
+                <p className="mt-3" style={{ color: "var(--color-text)" }}>
+                  Automatic registration: there is no separate sign-up form.
+                  When you use AI Workspace while signed in to ChatGPT, the
+                  extension automatically registers an AI Workspace account for
+                  you and sends your ChatGPT user ID, email address and name to
+                  our backend. We use this to identify your account, check your
+                  plan and licence, and provide account-backed features.
+                </p>
               </div>
 
               <div>
@@ -502,8 +510,11 @@ export default function PrivacyPage() {
               <li>chat sharing features</li>
               <li>server-backed features that require backend processing</li>
               <li>
-                optional summarization or API-backed enhancement features, if
-                enabled
+                AI features you choose to use — Summarize, Prompt Optimizer,
+                Side Chat, Enhanced (Smart) follow-up suggestions, AI Tags (chat
+                titles only) and Tangent View — which send the content they need
+                to our backend, which passes it to the OpenAI API to generate the
+                result
               </li>
             </ul>
             <p className="mt-4" style={{ color: "var(--color-text)" }}>
@@ -550,7 +561,22 @@ export default function PrivacyPage() {
                   <li>email delivery and invitation handling</li>
                   <li>referral or affiliate attribution services</li>
                   <li>customer support tooling</li>
+                  <li>
+                    AI model processing for AI features (OpenAI, via the OpenAI
+                    API)
+                  </li>
                 </ul>
+                <p className="mt-3" style={{ color: "var(--color-text)" }}>
+                  OpenAI as processor for AI features: when you use Summarize,
+                  Prompt Optimizer, Side Chat, Enhanced (Smart) follow-up
+                  suggestions, AI Tags or Tangent View, the content needed for
+                  that request (for example the selected passage, message, prompt
+                  or chat titles) is sent from our backend to the OpenAI API,
+                  which processes it on our behalf to generate the result, subject
+                  to OpenAI&apos;s API data-usage terms. Features that don&apos;t
+                  use AI do not send your conversation content to OpenAI through
+                  us.
+                </p>
               </div>
 
               <div>
@@ -690,6 +716,11 @@ export default function PrivacyPage() {
                 infrastructure
               </li>
               <li>payment processors such as Stripe</li>
+              <li>
+                OpenAI, through the OpenAI API, as processor for the AI features
+                you use (Summarize, Prompt Optimizer, Side Chat, Enhanced
+                follow-ups, AI Tags and Tangent View)
+              </li>
               <li>authentication providers such as Google</li>
               <li>
                 supported AI platform providers such as OpenAI, Anthropic, xAI,

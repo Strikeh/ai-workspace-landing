@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Best Superpower ChatGPT Alternative | AI Workspace",
   description:
-    "Looking for a Superpower ChatGPT alternative? AI Workspace organizes ChatGPT, Claude & Grok with workspaces, prompts, highlights, and exports — 100% local, AES-256 encrypted, no account, zero telemetry. Free to start.",
+    "Looking for a Superpower ChatGPT alternative? AI Workspace organizes ChatGPT, Claude & Grok with workspaces, prompts, highlights, and exports — local-first, with optional sync and AES-256 encrypted prompt vaults. Free to start.",
   keywords: [
     "superpower chatgpt alternative",
     "superpower chat alternative",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Best Superpower ChatGPT Alternative | AI Workspace",
     description:
-      "AI Workspace is the privacy-first Superpower ChatGPT alternative: workspaces, prompts, highlights, and exports for ChatGPT, Claude & Grok — stored 100% on your device.",
+      "AI Workspace is the local-first Superpower ChatGPT alternative: workspaces, prompts, highlights, and exports for ChatGPT, Claude & Grok — stored locally on your device.",
     url: "https://getaiworkspace.com/superpower-chatgpt-alternative",
     siteName: "AI Workspace",
     locale: "en_US",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Best Superpower ChatGPT Alternative | AI Workspace",
     description:
-      "The privacy-first Superpower ChatGPT alternative. Workspaces, prompts, highlights & exports for ChatGPT, Claude & Grok — 100% local and encrypted.",
+      "The local-first Superpower ChatGPT alternative. Workspaces, prompts, highlights & exports for ChatGPT, Claude & Grok — local-first, with encrypted prompt vaults.",
   },
 };
 

@@ -35,11 +35,11 @@ const faqCategories: FaqCategory[] = [
     items: [
       {
         q: "What is AI Workspace?",
-        a: "AI Workspace is a browser extension that adds workspaces, folders, a prompt library, navigation tools, and privacy features to ChatGPT, Claude, and Grok. It works directly inside the AI's website — no separate app, no account, and all data stays local in your browser.",
+        a: "AI Workspace is a browser extension that adds workspaces, folders, a prompt library, navigation tools, and privacy features to ChatGPT, Claude, and Grok. It works directly inside the AI's website — no separate app, no sign-up form, and your folders, prompts, notes and highlights are stored locally in your browser.",
       },
       {
         q: "Is AI Workspace free?",
-        a: "Yes. The core features are free forever: up to 3 custom workspaces, basic prompt management (up to 5 saved prompts), folders, and local history. Pro ($4.92/month billed annually ($59/year), or $6.99/month billed monthly) adds unlimited prompts, vaults and notes, encrypted storage, the full Image Gallery, Smart Conversation Outline, unlimited folders and categories, pinned messages, and multi-platform support.",
+        a: "Yes. The core features are free forever: up to 3 custom workspaces, basic prompt management (up to 5 saved prompts), folders, and local history. Pro ($4.92/month billed annually ($59/year), or $6.99/month billed monthly) adds unlimited prompts, vaults and notes, vault encryption, the full Image Gallery, Smart Conversation Outline, unlimited folders and categories, pinned messages, and multi-platform support.",
       },
       {
         q: "Do I need a ChatGPT Plus subscription?",
@@ -47,7 +47,7 @@ const faqCategories: FaqCategory[] = [
       },
       {
         q: "How do I install AI Workspace?",
-        a: "Install it from the Chrome Web Store with one click — no account or signup needed. After installing, open ChatGPT and the AI Workspace sidebar appears automatically.",
+        a: "Install it from the Chrome Web Store with one click — no sign-up form to fill in. After installing, open ChatGPT and the AI Workspace sidebar appears automatically.",
       },
       {
         q: "Which browsers are supported?",
@@ -117,19 +117,19 @@ const faqCategories: FaqCategory[] = [
     items: [
       {
         q: "Where is my data stored?",
-        a: "100% locally in your browser. AI Workspace is local-first by design: no cloud sync, no external servers, no account. Nothing leaves your device unless you manually export it.",
+        a: "Your organisational data — workspaces, folders, tags, notes, highlights, bookmarks, prompts and exports — is stored locally in your browser. A few things do reach our server: licence and account details (your ChatGPT user ID, email and name, registered automatically), anonymous aggregated usage counts, content you send to an AI feature, and — only if you turn it on (Pro) — cloud sync of workspace, folder and tag names and chat-to-folder mappings. See the privacy policy for the full list.",
       },
       {
         q: "Are my chats sent to AI Workspace servers?",
-        a: "No. We have zero access to your chats. Unlike some other extensions that sync data to their servers, AI Workspace keeps everything on your device and sends no telemetry.",
+        a: "Not for organising them. Folders, tags, notes, highlights, search and exports work locally and don't upload your conversations. Content is sent only when you use an AI feature — Summarize, Prompt Optimizer, Side Chat, Smart follow-ups, Tangent View, or AI Tags (chat titles only) — which passes it through our server to OpenAI to generate the result. Separately, the extension sends anonymous, aggregated feature-usage counts (on by default).",
       },
       {
         q: "What is an encrypted vault?",
-        a: "A vault protects a workspace with AES-256 encryption — the same standard used by password managers. It's built for consultants, agencies, and anyone handling sensitive client data. Encryption is a Pro feature: the free plan includes up to 3 regular (unencrypted) workspaces, Pro adds unlimited encrypted vaults.",
+        a: "An encrypted vault protects the prompts, prompt folders, chat folders and tags inside it with AES-256-GCM, using a key derived from your password (PBKDF2). Notes, highlights and the conversations themselves are not encrypted, and vaults are excluded from cloud sync. Encrypted vaults are a Pro feature: the free plan includes up to 3 regular (unencrypted) workspaces.",
       },
       {
         q: "Can the extension read my conversations?",
-        a: "Any extension that enhances ChatGPT needs permission to read the page — that's how folders and highlights work. What matters is what happens next: AI Workspace processes everything locally and transmits nothing. The code sends no conversation data anywhere.",
+        a: "Any extension that enhances ChatGPT needs permission to read the page — that's how folders and highlights work. What matters is what happens next: the organising features process the page locally. Conversation content leaves your browser only when you use an AI feature (Summarize, Prompt Optimizer, Side Chat, Smart follow-ups, Tangent View, AI Tags), and then only what that feature needs, via our server to OpenAI.",
       },
       {
         q: "What happens to my data if I uninstall?",
@@ -137,7 +137,7 @@ const faqCategories: FaqCategory[] = [
       },
       {
         q: "Is AI Workspace GDPR compliant?",
-        a: "Yes. Since no personal data is collected or processed on external servers, compliance is straightforward: your data simply never leaves your browser.",
+        a: "We process a limited amount of personal data — mainly your ChatGPT user ID, email and name for licensing, anonymous usage counts, and content you send to AI features — and handle it under GDPR. Most of your organisational data stays in your browser. Our privacy policy lists what is processed, why, which processors (such as OpenAI for AI features) are involved, and how to exercise your rights.",
       },
     ],
   },
@@ -146,7 +146,7 @@ const faqCategories: FaqCategory[] = [
     items: [
       {
         q: "How is AI Workspace different from Superpower ChatGPT?",
-        a: "The main differences are isolated workspaces (Superpower uses a single workspace), local-first storage vs cloud sync, AES-256 encrypted vaults, and multi-platform support for Claude and Grok. See our full comparison at /superpower-chatgpt-alternative.",
+        a: "The main differences are isolated workspaces (Superpower uses a single workspace), local-first storage with optional sync, AES-256 encrypted prompt vaults, and multi-platform support for Claude and Grok. See our full comparison at /superpower-chatgpt-alternative.",
       },
       {
         q: "How is AI Workspace different from GPT Master?",
@@ -162,7 +162,7 @@ const faqCategories: FaqCategory[] = [
       },
       {
         q: "What is the best ChatGPT folder extension?",
-        a: "It depends on what you need. If you want simple folders only, several lightweight options work. If you manage multiple clients or projects, need privacy guarantees, or use Claude and Grok too, AI Workspace's combination of workspaces, encryption, and multi-platform support is unique in the category.",
+        a: "It depends on what you need. If you want simple folders only, several lightweight options work. If you manage multiple clients or projects, want local-first storage, or use Claude and Grok too, AI Workspace's combination of workspaces, encrypted vaults, and multi-platform support is unique in the category.",
       },
     ],
   },
@@ -171,7 +171,7 @@ const faqCategories: FaqCategory[] = [
     items: [
       {
         q: "What's the difference between Free and Pro?",
-        a: "Free includes up to 3 workspaces, limited prompts and notes, and no encryption. Pro ($4.92/month billed annually ($59/year) or $6.99/month billed monthly) offers unlimited prompts, vaults, and notes, encrypted storage, full Image Gallery, Smart Conversation Outline, unlimited folders & categories, pinned messages, and multi-platform support.",
+        a: "Free includes up to 3 workspaces, limited prompts and notes, and no encryption. Pro ($4.92/month billed annually ($59/year) or $6.99/month billed monthly) offers unlimited prompts, vaults, and notes, vault encryption, full Image Gallery, Smart Conversation Outline, unlimited folders & categories, pinned messages, and multi-platform support.",
       },
       {
         q: "Can I cancel anytime?",

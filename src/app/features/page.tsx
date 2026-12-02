@@ -169,7 +169,7 @@ const moreFeatures = [
   { icon: StickyNote, label: "Notes on any conversation" },
   { icon: Download, label: "Export to JSON, TXT, Markdown & PDF" },
   { icon: Bell, label: "Audio notifications for AI responses" },
-  { icon: Lock, label: "AES-256 encrypted vaults" },
+  { icon: Lock, label: "AES-256 encrypted prompt vaults" },
   { icon: Sparkles, label: "Auto-organize Custom GPT conversations" },
 ];
 
@@ -210,8 +210,8 @@ export default function FeaturesPage() {
         </h1>
         <p className="text-lg text-slate-400 max-w-2xl mx-auto">
           One extension adds workspaces, folders, prompts, navigation, and
-          privacy tools to ChatGPT, Claude &amp; Grok — 100% local-first, no
-          account required.
+          privacy tools to ChatGPT, Claude &amp; Grok — local-first, no
+          sign-up required.
         </p>
       </section>
 
@@ -291,7 +291,7 @@ export default function FeaturesPage() {
             <ArrowRight className="w-5 h-5" />
           </a>
           <p className="mt-6 text-sm text-slate-500">
-            Free forever • No account required • Works with ChatGPT, Claude
+            Free forever • No sign-up required • Works with ChatGPT, Claude
             &amp; Grok
           </p>
         </div>

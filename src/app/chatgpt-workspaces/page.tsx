@@ -21,7 +21,7 @@ const pageUrl = "https://getaiworkspace.com/chatgpt-workspaces";
 export const metadata: Metadata = {
   title: "ChatGPT Workspaces: Separate Clients & Projects | AI Workspace",
   description:
-    "Create unlimited isolated workspaces inside ChatGPT. Keep clients, projects, and personal chats completely separate — with optional AES-256 encryption.",
+    "Create unlimited isolated workspaces inside ChatGPT. Keep clients, projects, and personal chats completely separate — with optional AES-256 encrypted prompt vaults.",
   keywords: [
     "ChatGPT workspaces",
     "ChatGPT workspace extension",
@@ -55,7 +55,7 @@ const faqs = [
   },
   {
     q: "Does ChatGPT have workspaces built in?",
-    a: "No. ChatGPT offers Projects, which group chats with shared files and instructions, but everything still lives in one sidebar under one context. Workspaces in AI Workspace are fully isolated from each other and can be encrypted individually.",
+    a: "No. ChatGPT offers Projects, which group chats with shared files and instructions, but everything still lives in one sidebar under one context. Workspaces in AI Workspace are fully isolated from each other, and Pro adds encrypted vaults for sensitive prompts.",
   },
   {
     q: "What is the difference between workspaces and folders?",
@@ -63,11 +63,11 @@ const faqs = [
   },
   {
     q: "Where is my workspace data stored?",
-    a: "100% locally in your browser. AI Workspace is local-first: no cloud sync, no account, no telemetry. Sensitive workspaces can additionally be protected with AES-256 encrypted vaults.",
+    a: "Locally in your browser. AI Workspace is local-first: workspaces, folders, tags, notes and prompts are stored on your device. Optional cloud sync (Pro, off by default) copies workspace, folder and tag names and chat-to-folder mappings to our server so they appear on your other browsers. Encrypted vaults (Pro) protect the prompts, folders and tags inside them with AES-256-GCM and are not synced.",
   },
   {
     q: "Are ChatGPT workspaces free?",
-    a: "Yes — workspaces are part of the free core features: the free plan includes up to 3 workspaces. Pro ($4.92/month billed annually) adds unlimited workspaces, encryption, and unlimited prompts and notes.",
+    a: "Yes — workspaces are part of the free core features: the free plan includes up to 3 workspaces. Pro ($4.92/month billed annually) adds unlimited workspaces, encrypted vaults, and unlimited prompts and notes.",
   },
   {
     q: "Do workspaces work on Claude and Grok too?",
@@ -187,7 +187,7 @@ export default function ChatGPTWorkspacesPage() {
               </a>
             </div>
             <p className="text-xs text-slate-500">
-              4.5★ on Chrome Web Store • No account required • Updated June
+              4.5★ on Chrome Web Store • No sign-up required • Updated June
               2026
             </p>
 
@@ -200,9 +200,9 @@ export default function ChatGPTWorkspacesPage() {
                 ChatGPT has no built-in workspaces — every conversation lands
                 in one shared sidebar. AI Workspace adds unlimited isolated
                 workspaces on top of ChatGPT, Claude, and Grok, each with its
-                own folders, tags, prompt library, and notes. Data stays 100%
-                local in your browser, with optional AES-256 encrypted vaults
-                for sensitive client work.
+                own folders, tags, prompt library, and notes. Your workspace data
+                is stored locally in your browser, with optional AES-256
+                encrypted prompt vaults for sensitive client work.
               </p>
             </div>
 
@@ -348,7 +348,7 @@ export default function ChatGPTWorkspacesPage() {
               >
                 annotated
               </Link>{" "}
-              workspace of its own, and the sensitive client is locked in an
+              workspace of its own, and the sensitive client&apos;s prompts are locked in an
               AES-256 encrypted vault.
             </p>
           </div>
@@ -362,13 +362,13 @@ export default function ChatGPTWorkspacesPage() {
             {[
               {
                 icon: Shield,
-                title: "100% local-first",
-                body: "All workspace data stays in your browser. No cloud, no account, zero telemetry.",
+                title: "Local-first",
+                body: "Workspace data is stored in your browser. Cloud sync is optional (Pro) and off by default.",
               },
               {
                 icon: Lock,
                 title: "AES-256 vaults",
-                body: "Encrypt individual workspaces for client or confidential work.",
+                body: "Encrypt the prompts, folders and tags of confidential work (Pro).",
               },
               {
                 icon: Sparkles,

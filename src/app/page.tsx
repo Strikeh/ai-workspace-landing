@@ -177,7 +177,7 @@ const carouselSlides = [
   },
   {
     src: "/images/carousel/BrandBird 2025-11-20 19.46.23.png",
-    alt: "ChatGPT data management with encrypted vault storage, AES-256 security, and local-only data storage for privacy protection",
+    alt: "ChatGPT data management with encrypted prompt vaults and local-first storage",
   },
   {
     src: "/images/carousel/BrandBird 2025-11-20 19.46.47.png",
@@ -763,7 +763,7 @@ export default function Home() {
                         d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"
                       />
                     </svg>
-                    <span>100% local storage</span>
+                    <span>Local-first storage</span>
                   </div>
                 </div>
 
@@ -890,12 +890,12 @@ export default function Home() {
             <div className="mt-20 p-1 rounded-2xl bg-gradient-to-r from-transparent via-white/10 to-transparent">
               <div className="bg-slate-900/80 backdrop-blur-md rounded-xl border border-white/5 p-8 grid md:grid-cols-3 gap-8 text-center">
                 <div className="space-y-2">
-                  <div className="text-3xl font-bold text-white">100%</div>
+                  <div className="text-3xl font-bold text-white">Local</div>
                   <div className="text-sm text-cyan-400 font-medium uppercase tracking-wider">
-                    Secure & Private
+                    First Storage
                   </div>
                   <div className="text-xs text-slate-500">
-                    Local storage only
+                    Cloud sync optional
                   </div>
                 </div>
                 <div className="space-y-2 border-l border-r border-white/5">
@@ -1778,7 +1778,7 @@ export default function Home() {
                 },
                 {
                   q: "What's the difference between Free and Pro?",
-                  a: "Free includes up to 3 workspaces, limited prompts and notes, message notes & bookmarks, unlimited heuristic follow-up suggestions plus 5 Smart (AI-powered) follow-ups every week, and no encryption. Pro ($4.92/month billed annually ($59/year) or $6.99/month billed monthly) offers unlimited prompts, vaults, and notes, unlimited Smart (AI) follow-up suggestions, encrypted storage, full Image Gallery, Smart Conversation Outline, unlimited folders & categories, pinned messages, and multi-platform support.",
+                  a: "Free includes up to 3 workspaces, limited prompts and notes, message notes & bookmarks, unlimited heuristic follow-up suggestions plus 5 Smart (AI-powered) follow-ups every week, and no encryption. Pro ($4.92/month billed annually ($59/year) or $6.99/month billed monthly) offers unlimited prompts, vaults, and notes, unlimited Smart (AI) follow-up suggestions, vault encryption, full Image Gallery, Smart Conversation Outline, unlimited folders & categories, pinned messages, and multi-platform support.",
                 },
                 {
                   q: "Can I install the extension on Microsoft Edge or Firefox?",
@@ -1786,11 +1786,11 @@ export default function Home() {
                 },
                 {
                   q: "Is my data stored securely?",
-                  a: "Yes. All prompts, notes, and chats are saved locally in vaults. Private vaults are protected with AES-256 encryption. Nothing is sent to external servers unless you manually export.",
+                  a: "Your prompts, notes, folders and chat organisation are saved locally in your browser. Encrypted vaults (Pro) protect the prompts, folders and tags inside them with AES-256-GCM; notes and highlights are not encrypted. Data reaches our server only for licensing, anonymous usage counts, AI features you use, and optional Pro cloud sync — see the privacy policy.",
                 },
                 {
                   q: "Are my chats saved anywhere other than my personal device?",
-                  a: "No. Unlike some other extensions (e.g., Superpower ChatGPT) that may sync your data to their servers, AI Workspace keeps 100% of your data locally on your device. We have zero access to your chats.",
+                  a: "Your chats themselves stay in your ChatGPT account. AI Workspace stores its folders, tags, notes and highlights locally on your device and doesn't upload your conversations to organise them. Content is sent to our server only when you use an AI feature (passed on to OpenAI), and optional Pro cloud sync stores only workspace, folder and tag names and chat-to-folder mappings.",
                 },
                 {
                   q: "How can I request a feature or report a bug?",
@@ -2017,7 +2017,7 @@ export default function Home() {
                     "Image Gallery - Search, View & Download All Images",
                     "Pinned Messages & Advanced Notes",
                     "Reference Chats - Link conversations with one click",
-                    "AES-256 Encryption + Autolock",
+                    "Encrypted prompt vaults (AES-256) + Autolock",
                     "Variable injection in prompts",
                     "Quick access menus",
                     "Search inside chats & prompts",

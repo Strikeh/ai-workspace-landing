@@ -230,7 +230,7 @@ export default async function GuidePage({
           </h2>
           <p className="text-slate-400 mb-6">
             AI Workspace works inside ChatGPT, Claude &amp; Grok. Free to
-            install, no account required, 100% local-first.
+            install, no sign-up required, local-first.
           </p>
           <a
             href={installUrl}

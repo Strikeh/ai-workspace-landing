@@ -61,11 +61,11 @@ const faqs = [
   },
   {
     q: "Is my image data uploaded anywhere?",
-    a: "No. Like everything in AI Workspace, the gallery runs locally in your browser. No images or prompts are sent to external servers, and no account is required.",
+    a: "No. Like everything in AI Workspace, the gallery runs locally in your browser. Images and prompts are indexed in your browser and are not uploaded to our servers, and there is no sign-up form.",
   },
   {
     q: "Is the image gallery free?",
-    a: "The core gallery is included free. The full Image Gallery experience is part of Pro ($4.92/month billed annually), alongside unlimited prompts, notes, vaults, and encrypted storage.",
+    a: "The core gallery is included free. The full Image Gallery experience is part of Pro ($4.92/month billed annually), alongside unlimited prompts, notes, vaults, and vault encryption.",
   },
 ];
 
@@ -154,7 +154,7 @@ export default function ImageGalleryPage() {
               </a>
             </div>
             <p className="text-xs text-slate-500">
-              4.5★ on Chrome Web Store • No account required • Updated June
+              4.5★ on Chrome Web Store • No sign-up required • Updated June
               2026
             </p>
 
@@ -290,12 +290,12 @@ export default function ImageGalleryPage() {
         <div className="mx-auto max-w-4xl px-6 lg:px-8 text-center">
           <Shield className="w-10 h-10 text-cyan-400 mx-auto mb-4" />
           <h2 className="text-2xl font-bold text-white mb-3">
-            Your images never leave your browser
+            Your gallery is indexed in your browser
           </h2>
           <p className="text-slate-400 max-w-2xl mx-auto m-0">
             The gallery is built local-first: images and prompts are indexed in
-            your browser, nothing is uploaded, and there is no account. Zero
-            telemetry, GDPR compliant.
+            your browser and are not uploaded to our servers. See the privacy
+            policy for the limited data the extension does send.
           </p>
         </div>
       </section>

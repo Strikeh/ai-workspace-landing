@@ -12,7 +12,7 @@ AI Workspace transforms how you work with ChatGPT, Claude, and Grok. Keep your c
 WHAT YOU GET:
 
 Workspaces & Encryption
-Create dedicated workspaces to separate your work, personal, and sensitive data. Use Encrypted Workspaces with AES-256 encryption to keep critical information secure.
+Create dedicated workspaces to separate your work, personal, and sensitive data. Pro adds encrypted vaults that protect the prompts, folders and tags inside them with AES-256-GCM.
 
 Smart Organization & Local Search
 Organize conversations into folders, create categories, and tag chats. Use lightning-fast local search to find any prompt or conversation instantly, even across thousands of items.
@@ -44,10 +44,10 @@ Choose from multiple themes, customize folder colors, and create colored tags. O
 And much more!
 
 Multi-Platform Support
-Works seamlessly with ChatGPT (including GPTs, Projects, and Advanced Voice), Claude.ai, and Grok. Sync your vaults and organization across platforms.
+Works seamlessly with ChatGPT (including GPTs, Projects, and Advanced Voice), Claude.ai, and Grok. Optional cloud sync (Pro, off by default) keeps your workspace and folder structure in step across browsers.
 
-PRIVACY FIRST
-Everything stays on your computer. No data is sent to external servers. No tracking, no analytics, no hidden telemetry. Your conversations remain completely private.
+LOCAL-FIRST
+Your workspaces, folders, tags, notes, highlights and prompts are stored locally in your browser. Some data does reach our server: your ChatGPT user ID, email and name for licensing, anonymous aggregated usage counts, content you send to AI features (Summarize, Prompt Optimizer, Side Chat, Smart follow-ups, AI Tags, Tangent View — processed by OpenAI), and, only if you turn it on, Pro cloud sync of names and folder mappings. Details: https://www.getaiworkspace.com/privacy
 
 PRODUCTIVITY FEATURES
 • Keyboard shortcuts for power users (Ctrl+Shift+H for highlighting)
@@ -73,7 +73,7 @@ GET SUPPORT
 
 ---
 
-Privacy Promise: Unlike other extensions, AI Workspace keeps your data local in your browser. No external servers, no tracking.
+Privacy Promise: AI Workspace is local-first — your organisation lives in your browser, and our privacy policy lists exactly what is sent and why.
 
 Performance Promise: 73% faster scrolling in long conversations with smart thread trimming.
 

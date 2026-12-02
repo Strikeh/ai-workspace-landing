@@ -20,7 +20,7 @@ const siteConfig = {
   title:
     "ChatGPT Workspaces Chrome Extension | Organize Chats, Prompts & Projects",
   description:
-    "Create separate workspaces inside ChatGPT (3 free, unlimited with Pro). Separate clients, projects, and personal chats with complete context isolation. Built for freelancers, consultants, and developers. Works with ChatGPT, Claude & Grok. Free to start. 4.5★ rated Chrome extension. Privacy-first, local-only storage.",
+    "Create separate workspaces inside ChatGPT (3 free, unlimited with Pro). Separate clients, projects, and personal chats with complete context isolation. Built for freelancers, consultants, and developers. Works with ChatGPT, Claude & Grok. Free to start. 4.5★ rated Chrome extension. Local-first storage.",
   url: "https://getaiworkspace.com",
   ogImage: "https://getaiworkspace.com/og-image.png",
   keywords: [
@@ -207,7 +207,7 @@ export default function RootLayout({
                   },
                   availability: "https://schema.org/InStock",
                   description:
-                    "Annual billing: $59/year ($4.92/month) or Monthly billing: $6.99/month with unlimited prompts, encrypted storage, and premium features",
+                    "Annual billing: $59/year ($4.92/month) or Monthly billing: $6.99/month with unlimited prompts, encrypted vaults, and premium features",
                 },
               ],
               aggregateRating: {
@@ -222,13 +222,13 @@ export default function RootLayout({
               screenshot:
                 "https://getaiworkspace.com/images/carousel/BrandBird%202025-11-20%2011.36.08.png",
               featureList: [
-                "Local-first encrypted storage with AES-256",
+                "Local-first storage with AES-256 encrypted prompt vaults",
                 "Multi-platform AI integration (ChatGPT, Claude, Grok)",
                 "Advanced prompt management and organization",
                 "Conversation history and notes manager",
                 "AI-generated image gallery and export tools",
                 "GPT Store integration for custom GPTs",
-                "Zero telemetry and 100% cloud-free",
+                "Optional cloud sync (Pro, off by default)",
                 "Folder-based organization system",
                 "One-click export to Markdown/JSON/TXT/PDF",
                 "Dark/Light themes with customization",
@@ -305,7 +305,7 @@ export default function RootLayout({
                   name: "What's the difference between Free and Pro?",
                   acceptedAnswer: {
                     "@type": "Answer",
-                    text: "Free includes up to 3 workspaces, limited prompts and notes, and no encryption. Pro ($4.92/month billed annually ($59/year) or $6.99/month billed monthly) offers unlimited prompts, vaults, and notes, encrypted storage, full Image Gallery, unlimited folders & categories, pinned messages, and multi-platform support.",
+                    text: "Free includes up to 3 workspaces, limited prompts and notes, and no encryption. Pro ($4.92/month billed annually ($59/year) or $6.99/month billed monthly) offers unlimited prompts, vaults, and notes, vault encryption, full Image Gallery, unlimited folders & categories, pinned messages, and multi-platform support.",
                   },
                 },
                 {
@@ -321,7 +321,7 @@ export default function RootLayout({
                   name: "Is my data stored securely?",
                   acceptedAnswer: {
                     "@type": "Answer",
-                    text: "Yes. All prompts, notes, and chats are saved locally in vaults. Private vaults are protected with AES-256 encryption. Nothing is sent to external servers unless you manually export.",
+                    text: "Your prompts, notes, folders and chat organisation are saved locally in your browser. Encrypted vaults (Pro) protect the prompts, folders and tags inside them with AES-256-GCM; notes and highlights are not encrypted. Data reaches our server only for licensing, anonymous usage counts, AI features you use, and optional Pro cloud sync — see the privacy policy.",
                   },
                 },
                 {
@@ -329,7 +329,7 @@ export default function RootLayout({
                   name: "Are my chats saved anywhere other than my personal device?",
                   acceptedAnswer: {
                     "@type": "Answer",
-                    text: "No. Unlike some other extensions (e.g., Superpower ChatGPT) that may sync your data to their servers, AI Workspace keeps 100% of your data locally on your device. We have zero access to your chats.",
+                    text: "Your chats themselves stay in your ChatGPT account. AI Workspace stores its folders, tags, notes and highlights locally on your device and doesn't upload your conversations to organise them. Content is sent to our server only when you use an AI feature (passed on to OpenAI), and optional Pro cloud sync stores only workspace, folder and tag names and chat-to-folder mappings.",
                   },
                 },
                 {

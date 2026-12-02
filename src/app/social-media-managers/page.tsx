@@ -149,7 +149,7 @@ export default function SocialMediaManagersPage() {
               { value: "3,000+", label: "Social Media Managers" },
               { value: "45 min", label: "Saved per Day" },
               { value: "5\u00d7", label: "Faster Content Creation" },
-              { value: "100%", label: "Local & Private" },
+              { value: "Local", label: "First Storage" },
             ].map((stat, i) => (
               <div key={i}>
                 <div className="text-3xl md:text-4xl font-bold text-orange-400 mb-1">
@@ -549,7 +549,7 @@ export default function SocialMediaManagersPage() {
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-orange-900/30 via-black to-black pointer-events-none" />
         <div className="max-w-4xl mx-auto text-center relative z-10">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-orange-900/30 border border-orange-800 text-orange-300 text-sm font-medium mb-8">
-            <span>Free to install \u2014 no account needed</span>
+            <span>Free to install \u2014 no sign-up needed</span>
           </div>
           <h2 className="text-4xl md:text-5xl font-bold mb-6">
             Ready to Organize Your Brands?
@@ -600,7 +600,7 @@ export default function SocialMediaManagersPage() {
             />
             <FaqItem
               question="Is client content kept private?"
-              answer="Completely. All data is stored locally in your browser. Nothing is sent to our servers. Your clients' brand guidelines and content strategies stay on your machine."
+              answer="Your workspaces, folders, prompts and notes are stored locally in your browser; only AI features you choose to use send content (via our server to OpenAI). Your clients' brand guidelines and content strategies stay on your machine."
             />
             <FaqItem
               question="Can I search across all clients' past content?"

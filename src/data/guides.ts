@@ -48,7 +48,7 @@ export const guides: Guide[] = [
     steps: [
       {
         title: "Install AI Workspace Pro",
-        body: `<p class="text-slate-300 mb-4">Add <a href="${STORE_URL}" class="text-cyan-400 hover:text-cyan-300" target="_blank" rel="noopener noreferrer">AI Workspace Pro from the Chrome Web Store</a> — it also runs on Edge and Firefox. The extension holds a 4.5★ Chrome Web Store rating, the core organization features are free, and no account is required. Open chatgpt.com and the organization sidebar appears immediately.</p>`,
+        body: `<p class="text-slate-300 mb-4">Add <a href="${STORE_URL}" class="text-cyan-400 hover:text-cyan-300" target="_blank" rel="noopener noreferrer">AI Workspace Pro from the Chrome Web Store</a> — it also runs on Edge and Firefox. The extension holds a 4.5★ Chrome Web Store rating, the core organization features are free, and no sign-up is required. Open chatgpt.com and the organization sidebar appears immediately.</p>`,
       },
       {
         title: "Create workspaces for your big contexts",
@@ -70,7 +70,7 @@ export const guides: Guide[] = [
       },
       {
         q: "How many ChatGPT conversations can I organize for free?",
-        a: "AI Workspace Pro's core organization features — folders, workspaces, tags and pins — are free with no account required. Pro ($4.92/month billed annually) adds extras like encrypted vaults and unlimited prompts, but basic organization doesn't need it.",
+        a: "AI Workspace Pro's core organization features — folders, workspaces, tags and pins — are free with no sign-up required. Pro ($4.92/month billed annually) adds extras like encrypted vaults and unlimited prompts, but basic organization doesn't need it.",
       },
       {
         q: "Does organizing conversations change anything in my ChatGPT account?",
@@ -136,7 +136,7 @@ export const guides: Guide[] = [
       },
       {
         q: "Does bulk delete remove conversations from OpenAI's servers?",
-        a: "Bulk delete triggers the same deletion as ChatGPT's own delete button, so OpenAI's standard policy applies: deleted chats are scheduled for removal from their systems, typically within 30 days, unless retention is legally required. The extension itself stores nothing on any server.",
+        a: "Bulk delete triggers the same deletion as ChatGPT's own delete button, so OpenAI's standard policy applies: deleted chats are scheduled for removal from their systems, typically within 30 days, unless retention is legally required. The extension doesn't keep a copy of your conversations on its servers.",
       },
       {
         q: "What's the difference between archiving and deleting a chat?",
@@ -173,7 +173,7 @@ export const guides: Guide[] = [
     steps: [
       {
         title: "Install AI Workspace Pro",
-        body: `<p class="text-slate-300 mb-4">Get <a href="${STORE_URL}" class="text-cyan-400 hover:text-cyan-300" target="_blank" rel="noopener noreferrer">AI Workspace Pro</a> for Chrome, Edge or Firefox. The Smart Conversation Outline is part of the free core feature set and works on ChatGPT, Claude and Grok. No account or setup needed — open any conversation and it's available.</p>`,
+        body: `<p class="text-slate-300 mb-4">Get <a href="${STORE_URL}" class="text-cyan-400 hover:text-cyan-300" target="_blank" rel="noopener noreferrer">AI Workspace Pro</a> for Chrome, Edge or Firefox. The Smart Conversation Outline is part of the free core feature set and works on ChatGPT, Claude and Grok. No sign-up or setup needed — open any conversation and it's available.</p>`,
       },
       {
         title: "Open the outline with Ctrl+. and jump anywhere",
@@ -328,7 +328,7 @@ export const guides: Guide[] = [
       },
       {
         q: "Does exporting send my conversation to a third-party server?",
-        a: "Not with AI Workspace Pro. The extension is local-first with zero telemetry: exports are generated in your browser and saved straight to your computer. No conversation content is transmitted anywhere.",
+        a: "Not with AI Workspace Pro. Exports are generated locally in your browser and saved straight to your computer — exporting doesn't send conversation content to our servers or anyone else's.",
       },
     ],
     relatedFeature: { label: "Export & More Features", href: "/features" },
@@ -395,7 +395,7 @@ export const guides: Guide[] = [
       },
       {
         q: "Is the search data sent anywhere?",
-        a: "No. AI Workspace Pro is 100% local-first with zero telemetry — search runs entirely in your browser against locally stored data, and neither queries nor conversation content are sent to external servers.",
+        a: "No. Search runs in your browser against locally stored data, and AI Workspace Pro doesn't send your queries or conversation content to our servers.",
       },
     ],
     relatedFeature: { label: "Advanced Search", href: "/organization" },
@@ -424,7 +424,7 @@ export const guides: Guide[] = [
     steps: [
       {
         title: "Install AI Workspace Pro",
-        body: `<p class="text-slate-300 mb-4">Install <a href="${STORE_URL}" class="text-cyan-400 hover:text-cyan-300" target="_blank" rel="noopener noreferrer">AI Workspace Pro</a> on Chrome, Edge or Firefox. Workspaces are a free core feature and the extension needs no account — relevant if your own client agreements restrict the tools you can route work data through. Everything it stores lives locally in your browser.</p>`,
+        body: `<p class="text-slate-300 mb-4">Install <a href="${STORE_URL}" class="text-cyan-400 hover:text-cyan-300" target="_blank" rel="noopener noreferrer">AI Workspace Pro</a> on Chrome, Edge or Firefox. Workspaces are a free core feature with no sign-up form. If your client agreements restrict the tools you can route work data through, here's what it handles: workspaces, folders and tags are stored locally in your browser, and the extension registers your ChatGPT ID, email and name for licensing.</p>`,
       },
       {
         title: "Create one workspace per client",
@@ -435,8 +435,8 @@ export const guides: Guide[] = [
         body: `<p class="text-slate-300 mb-4">Within each client workspace, mirror the same folder skeleton — for example <span class="font-mono bg-slate-800 px-1.5 py-0.5 rounded text-cyan-300">Strategy</span>, <span class="font-mono bg-slate-800 px-1.5 py-0.5 rounded text-cyan-300">Deliverables</span>, <span class="font-mono bg-slate-800 px-1.5 py-0.5 rounded text-cyan-300">Research</span> — and give each client a signature color so one glance at the sidebar tells you whose context you're in. Tags handle cross-cutting states like <span class="font-mono bg-slate-800 px-1.5 py-0.5 rounded text-cyan-300">awaiting-feedback</span> or <span class="font-mono bg-slate-800 px-1.5 py-0.5 rounded text-cyan-300">billable</span>. A consistent skeleton means you never relearn your own filing system per client.</p>`,
       },
       {
-        title: "Encrypt sensitive client workspaces with AES-256 vaults",
-        body: `<p class="text-slate-300 mb-4">For clients under NDA or anyone whose data genuinely matters, turn the workspace into an encrypted vault. Vaults use <strong class="text-white">AES-256 encryption</strong> on the locally stored data, so organization data for that client is unreadable without the vault being unlocked — a meaningful line in a "how do you handle our information?" conversation. Encrypted vaults are part of Pro ($4.92/month billed annually); workspace isolation itself stays free. When an engagement ends, export the final conversations as PDFs for your records, then archive the workspace.</p>`,
+        title: "Protect sensitive client work with AES-256 encrypted vaults",
+        body: `<p class="text-slate-300 mb-4">For clients under NDA or anyone whose data genuinely matters, put that client's prompts, folders and tags in an encrypted vault. Vaults protect the data inside them with <strong class="text-white">AES-256 encryption</strong>, so that organization data is unreadable without the vault being unlocked (notes, highlights and the chats themselves aren't encrypted) — a meaningful line in a "how do you handle our information?" conversation. Encrypted vaults are part of Pro ($4.92/month billed annually); workspace isolation itself stays free. When an engagement ends, export the final conversations as PDFs for your records, then archive the workspace.</p>`,
       },
     ],
     faqs: [
@@ -454,7 +454,7 @@ export const guides: Guide[] = [
       },
       {
         q: "Is AES-256 encryption available on the free plan?",
-        a: "Encrypted vaults are a Pro feature ($4.92/month billed annually, $6.99 monthly). The free tier still includes isolated workspaces, folders and tags — and all data is local-first regardless of plan, with zero telemetry.",
+        a: "Encrypted vaults are a Pro feature ($4.92/month billed annually, $6.99 monthly). The free tier still includes isolated workspaces, folders and tags — and organization data is stored locally in your browser regardless of plan.",
       },
     ],
     relatedFeature: { label: "ChatGPT Workspaces", href: "/chatgpt-workspaces" },
@@ -529,15 +529,15 @@ export const guides: Guide[] = [
     slug: "how-to-keep-chatgpt-conversations-private",
     title: "How to Keep ChatGPT Conversations Private and Secure",
     description:
-      "Practical ChatGPT privacy: native data controls, temporary chats, and how a local-first extension with AES-256 vaults and zero telemetry fits in.",
+      "Practical ChatGPT privacy: native data controls, temporary chats, and how a local-first extension with AES-256 vaults and anonymous-only usage counts fits in.",
     category: "Privacy",
     readTime: "5 min read",
     updated: "June 11, 2026",
     heroImage: "/images/blog/privacy-shield.png",
     heroImageAlt:
-      "Privacy shield illustration representing local-first storage and AES-256 encryption for ChatGPT data",
+      "Privacy shield illustration representing local-first storage and AES-256 encrypted vaults",
     quickAnswer:
-      "Start with ChatGPT's own controls: temporary chats, the model-training opt-out and chat deletion. For the tools you add on top, pick carefully — any extension active on chatgpt.com can read the page. AI Workspace Pro is built local-first: all data stays in your browser, with zero telemetry, no account, and optional AES-256 encrypted vaults.",
+      "Start with ChatGPT's own controls: temporary chats, the model-training opt-out and chat deletion. For the tools you add on top, pick carefully — any extension active on chatgpt.com can read the page. AI Workspace Pro is built local-first: your organization is stored in your browser, telemetry is limited to anonymous usage counts, there's no sign-up form (it registers your ChatGPT ID, email and name for licensing), and AES-256 encrypted vaults are optional.",
     intro: `<p class="text-slate-300 mb-4">People paste sensitive things into ChatGPT — contracts, financials, health questions, client data. The privacy picture has three layers: what OpenAI does with your conversations, what your browser extensions can see, and how the data is stored on your end. Most advice covers only the first.</p>
 <p class="text-slate-300 mb-4">Here's an honest pass through all three, including a fact extension vendors rarely volunteer: an extension that runs on chatgpt.com can read what's on that page. That's true of every ChatGPT extension, this one included. What differs is what happens to the data afterwards — and that's worth checking before you install anything.</p>`,
     nativeFirst: `<p class="text-slate-300 mb-4">ChatGPT's built-in privacy controls are your first layer, and they cost nothing:</p>
@@ -550,7 +550,7 @@ export const guides: Guide[] = [
     steps: [
       {
         title: "Audit your extensions, then install local-first tools only",
-        body: `<p class="text-slate-300 mb-4">Review every extension with access to chatgpt.com and ask one question: where does my data go? Cloud-synced tools send your conversation data to their servers by design. <a href="${STORE_URL}" class="text-cyan-400 hover:text-cyan-300" target="_blank" rel="noopener noreferrer">AI Workspace Pro</a> takes the opposite approach: <strong class="text-white">100% local-first storage</strong>, zero telemetry, no data collection, and no account required — there's no server-side profile of you because there's no server side. It's also GDPR compliant.</p>`,
+        body: `<p class="text-slate-300 mb-4">Review every extension with access to chatgpt.com and ask one question: where does my data go? Some tools sync your conversation data to their servers by design. <a href="${STORE_URL}" class="text-cyan-400 hover:text-cyan-300" target="_blank" rel="noopener noreferrer">AI Workspace Pro</a> is <strong class="text-white">local-first</strong>: your organization is stored locally in your browser, cloud sync is optional (Pro, off by default) and covers names and folder mappings only, and telemetry is limited to anonymous, aggregated usage counts (on by default). There's no sign-up form, but the extension registers your ChatGPT ID, email and name for licensing, and AI features (Summarize, Prompt Optimizer, Side Chat, Smart follow-ups, AI Tags, Tangent View) send the content they need through our server to OpenAI.</p>`,
       },
       {
         title: "Separate sensitive work into its own workspace",
@@ -558,7 +558,7 @@ export const guides: Guide[] = [
       },
       {
         title: "Enable AES-256 encrypted vaults for the data that matters most",
-        body: `<p class="text-slate-300 mb-4">For the highest-stakes workspaces, enable vault encryption. Vaults encrypt the locally stored data with <strong class="text-white">AES-256</strong>, so even someone with access to your machine can't read that workspace's contents without unlocking it. Freelancers handling NDA-covered work use this per client — the <a href="/freelancers" class="text-cyan-400 hover:text-cyan-300">freelancer setup</a> shows the pattern. Vaults are part of Pro ($4.92/month billed annually); the local-first architecture applies to every plan.</p>`,
+        body: `<p class="text-slate-300 mb-4">For the highest-stakes workspaces, enable vault encryption. Vaults encrypt the prompts, folders and tags stored inside them with <strong class="text-white">AES-256</strong>, so someone with access to your machine can't read them without unlocking the vault. Notes, highlights and the chats themselves aren't encrypted. Freelancers handling NDA-covered work use this per client — the <a href="/freelancers" class="text-cyan-400 hover:text-cyan-300">freelancer setup</a> shows the pattern. Vaults are part of Pro ($4.92/month billed annually); the local-first architecture applies to every plan.</p>`,
       },
       {
         title: "Adopt habits that close the remaining gaps",
@@ -568,11 +568,11 @@ export const guides: Guide[] = [
     faqs: [
       {
         q: "Can ChatGPT extensions read my conversations?",
-        a: "Yes — any extension granted access to chatgpt.com can read the page content. That's how their features work. The real question is what happens next: local-first extensions like AI Workspace Pro keep all data in your browser with zero telemetry, while cloud-based tools upload it to their servers.",
+        a: "Yes — any extension granted access to chatgpt.com can read the page content. That's how their features work. The real question is what happens next: AI Workspace Pro stores your organization data locally in your browser, keeps cloud sync optional, and sends content to a server only when you run an AI feature. Check the same things for any extension you install.",
       },
       {
         q: "Does AI Workspace Pro send my data anywhere?",
-        a: "No. All data is stored locally in your browser — there's no cloud sync, no external servers, no telemetry and no data collection. The extension doesn't even require an account, so there's no user profile to associate data with.",
+        a: "Mostly it stays local: folders, workspaces, tags, notes, highlights, bookmarks and prompts are stored in your browser. What does leave it: anonymous, aggregated feature-usage counts (on by default); your ChatGPT user ID, email and name, which the extension registers automatically for licensing (there's no sign-up form); optional Pro cloud sync (off by default), which covers workspace, folder and tag names plus folder mappings and isn't end-to-end encrypted; and the content AI features (Summarize, Prompt Optimizer, Side Chat, Smart follow-ups, AI Tags, Tangent View) need, which goes through our server to OpenAI.",
       },
       {
         q: "Are my ChatGPT conversations used to train OpenAI's models?",
@@ -580,7 +580,7 @@ export const guides: Guide[] = [
       },
       {
         q: "What does AES-256 vault encryption actually protect?",
-        a: "Vaults encrypt the extension's locally stored data for a workspace using the AES-256 standard. Without unlocking the vault, that data is unreadable — protection against other people with access to your machine or browser profile.",
+        a: "Vaults encrypt the prompts, prompt folders, chat folders and tags inside them with AES-256-GCM, using a key derived from your password. Without unlocking the vault, that data is unreadable — protection against other people with access to your machine or browser profile. Notes, highlights, bookmarks and chat content aren't encrypted, and encrypted vaults are excluded from cloud sync.",
       },
     ],
     relatedFeature: { label: "Private Workspaces", href: "/chatgpt-workspaces" },
@@ -616,7 +616,7 @@ export const guides: Guide[] = [
     steps: [
       {
         title: "Install AI Workspace Pro to add real folders",
-        body: `<p class="text-slate-300 mb-4">Install <a href="${STORE_URL}" class="text-cyan-400 hover:text-cyan-300" target="_blank" rel="noopener noreferrer">AI Workspace Pro</a> on Chrome, Edge or Firefox. Folders are a free core feature — no account, no setup — and the extension holds a 4.5★ rating on the Chrome Web Store. Reload chatgpt.com and the folder sidebar is live.</p>`,
+        body: `<p class="text-slate-300 mb-4">Install <a href="${STORE_URL}" class="text-cyan-400 hover:text-cyan-300" target="_blank" rel="noopener noreferrer">AI Workspace Pro</a> on Chrome, Edge or Firefox. Folders are a free core feature — no sign-up, no setup — and the extension holds a 4.5★ rating on the Chrome Web Store. Reload chatgpt.com and the folder sidebar is live.</p>`,
       },
       {
         title: "Create nested folders and drag conversations in",
@@ -638,7 +638,7 @@ export const guides: Guide[] = [
       },
       {
         q: "Are extension folders free?",
-        a: "AI Workspace Pro's folders, tags, pins and workspaces are free core features, with no account required. Pro ($4.92/month billed annually) adds extras like AES-256 encrypted vaults, unlimited prompts and the full Image Gallery.",
+        a: "AI Workspace Pro's folders, tags, pins and workspaces are free core features, with no sign-up required. Pro ($4.92/month billed annually) adds extras like AES-256 encrypted vaults, unlimited prompts and the full Image Gallery.",
       },
       {
         q: "What happens to my folders if I uninstall the extension?",

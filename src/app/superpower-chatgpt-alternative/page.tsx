@@ -39,17 +39,17 @@ const INSTALL_URL =
 const switchReasons = [
   {
     icon: Server,
-    title: "Your data never leaves your browser",
+    title: "Local-first by default",
     description:
-      "Cloud-synced extensions send your conversations and prompts to their servers. AI Workspace stores everything locally — your chats, prompts, and notes stay on your device.",
+      "AI Workspace stores your organisation locally — folders, prompts, notes and highlights live in your browser. Cloud sync is optional (Pro, off by default) and covers names and folder mappings only.",
     accent: "text-emerald-400",
     bg: "bg-emerald-500/15",
   },
   {
     icon: Lock,
-    title: "AES-256 encrypted workspaces",
+    title: "Isolated workspaces, encrypted vaults",
     description:
-      "Keep client work, personal chats, and research separated and encrypted. No account, no login, no data sitting in someone else's database.",
+      "Keep client work, personal chats, and research separated, and lock sensitive prompts, folders and tags in AES-256 encrypted vaults (Pro).",
     accent: "text-cyan-400",
     bg: "bg-cyan-500/15",
   },
@@ -133,7 +133,7 @@ const switchSteps = [
     step: "01",
     title: "Install AI Workspace",
     description:
-      "Add the extension to Chrome in one click. No account, no credit card, no onboarding wall.",
+      "Add the extension to Chrome in one click. No sign-up form, no credit card, no onboarding wall.",
   },
   {
     step: "02",
@@ -153,12 +153,12 @@ const faqItems = [
   {
     question: "What is the best Superpower ChatGPT alternative?",
     answer:
-      "AI Workspace is a privacy-first alternative to Superpower ChatGPT. It adds workspaces, folders, a prompt library, persistent highlights, thread trimming, an image gallery, notes, and exports to ChatGPT, Claude, and Grok — while keeping all of your data stored 100% locally in your browser instead of syncing it to a server.",
+      "AI Workspace is a local-first alternative to Superpower ChatGPT. It adds workspaces, folders, a prompt library, persistent highlights, thread trimming, an image gallery, notes, and exports to ChatGPT, Claude, and Grok — while storing your organisation locally in your browser, with cloud sync optional.",
   },
   {
     question: "Is AI Workspace more private than Superpower ChatGPT?",
     answer:
-      "Yes. AI Workspace stores your conversations, prompts, and notes locally on your device with optional AES-256 encryption and zero telemetry. There is no account to create and no data sent to external servers, which makes it a strong choice for anyone handling client or sensitive work.",
+      "AI Workspace is local-first: your folders, prompts, notes and highlights are stored on your device, cloud sync is optional (Pro, off by default), and Pro adds AES-256 encrypted prompt vaults. It does send some data to our server: your ChatGPT ID, email and name for licensing, anonymous usage counts, and content you send to AI features (processed by OpenAI). The privacy policy lists everything.",
   },
   {
     question: "Can I switch from Superpower ChatGPT without losing my chats?",
@@ -237,18 +237,18 @@ export default function SuperpowerAlternativePage() {
             <FadeIn>
               <div className="mb-8 inline-flex items-center gap-2 rounded-full border border-cyan-500/30 bg-cyan-500/10 px-3 py-1 text-xs font-bold uppercase tracking-widest text-cyan-400 backdrop-blur-sm">
                 <Sparkles className="h-3 w-3" />
-                The privacy-first Superpower ChatGPT alternative
+                The local-first Superpower ChatGPT alternative
               </div>
               <h1 className="mb-6 bg-gradient-to-r from-white via-cyan-100 to-cyan-400 bg-clip-text text-4xl font-bold tracking-tight text-transparent sm:text-6xl">
-                A Superpower ChatGPT alternative that keeps your data on your
-                device
+                A Superpower ChatGPT alternative that keeps your organisation
+                on your device
               </h1>
               <p className="mx-auto mb-10 max-w-3xl text-lg leading-8 text-slate-400 sm:text-xl">
                 AI Workspace gives you everything you loved about Superpower
                 ChatGPT — workspaces, folders, prompts, highlights, and exports
-                — across ChatGPT, Claude, and Grok. The difference: nothing is
-                synced to a server. Your conversations stay 100% local and
-                encrypted.
+                — across ChatGPT, Claude, and Grok. The difference: it&apos;s
+                local-first. Your folders, prompts and notes live in your
+                browser, and cloud sync is optional.
               </p>
 
               <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
@@ -272,8 +272,8 @@ export default function SuperpowerAlternativePage() {
 
             <div className="mt-10 grid gap-4 sm:grid-cols-3">
               {[
-                "100% local storage — no cloud sync",
-                "AES-256 encrypted, zero telemetry",
+                "Local-first storage — sync optional",
+                "AES-256 encrypted prompt vaults",
                 "Works with ChatGPT, Claude & Grok",
               ].map((item) => (
                 <FadeIn key={item}>
@@ -361,7 +361,7 @@ export default function SuperpowerAlternativePage() {
               </h2>
               <p className="text-lg text-slate-400">
                 AI Workspace replaces a stack of single-purpose extensions with
-                one cohesive, privacy-first workspace.
+                one cohesive, local-first workspace.
               </p>
             </FadeIn>
           </div>
@@ -431,14 +431,14 @@ export default function SuperpowerAlternativePage() {
             </div>
             <div>
               <h3 className="mb-2 text-2xl font-bold text-white">
-                Privacy by design — not by policy
+                Local-first by design
               </h3>
               <p className="text-slate-400">
-                There is no account to create and no server storing your
-                conversations. AI Workspace keeps your data local, with optional
-                AES-256 encryption and zero telemetry, so privacy is guaranteed
-                by how the extension is built — not by a promise in a privacy
-                page.{" "}
+                Organising your chats doesn&apos;t upload them: folders, prompts,
+                notes and highlights are stored in your browser, with optional
+                AES-256 encrypted prompt vaults. Licensing, anonymous usage
+                counts, AI features and optional sync do involve our server —
+                the privacy policy spells out exactly what.{" "}
                 <Link
                   href="/privacy"
                   className="text-cyan-400 underline hover:text-cyan-300"
@@ -501,7 +501,7 @@ export default function SuperpowerAlternativePage() {
             </h2>
             <p className="mx-auto mb-10 max-w-2xl text-lg text-slate-400">
               Make the switch to a faster, more private workspace for ChatGPT,
-              Claude, and Grok. Free to start, no account required.
+              Claude, and Grok. Free to start, no sign-up required.
             </p>
             <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
               <a

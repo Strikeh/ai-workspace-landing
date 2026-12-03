@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Privacy Policy For AI Workspace",
   description:
-    "Privacy Policy for AI Workspace covering local browser processing, optional cloud sync, account features, billing, telemetry, and trusted service providers.",
+    "Privacy Policy for AI Workspace covering local browser processing, Local-only mode, local backups, optional cloud sync, account features, billing, telemetry, and trusted service providers.",
 };
 
 export default function PrivacyPage() {
@@ -57,7 +57,7 @@ export default function PrivacyPage() {
           className="text-sm mb-12"
           style={{ color: "var(--color-text-muted)" }}
         >
-          Last updated: December 2, 2026
+          Last updated: December 3, 2026
         </p>
 
         <div className="prose prose-invert max-w-none space-y-8">
@@ -142,17 +142,26 @@ export default function PrivacyPage() {
                     applicable
                   </li>
                   <li>
-                    authentication tokens or session-linked credentials required
-                    to keep you signed in and verify your account status
+                    AI Workspace sign-in tokens required to keep you signed in
+                    and verify your account status
                   </li>
                 </ul>
                 <p className="mt-3" style={{ color: "var(--color-text)" }}>
-                  Automatic registration: there is no separate sign-up form.
-                  When you use AI Workspace while signed in to ChatGPT, the
-                  extension automatically registers an AI Workspace account for
-                  you and sends your ChatGPT user ID, email address and name to
-                  our backend. We use this to identify your account, check your
-                  plan and licence, and provide account-backed features.
+                  Automatic registration: when you use AI Workspace while signed
+                  in to ChatGPT, the extension registers you with our backend
+                  using only your ChatGPT user ID, so we can check your plan and
+                  licence. Your email address and name are only sent if you
+                  create an AI Workspace account, buy a plan, send a referral
+                  invite or contact us.
+                </p>
+                <p className="mt-3" style={{ color: "var(--color-text)" }}>
+                  ChatGPT session token: to load your chat list and conversations
+                  from ChatGPT, the extension uses the session token of your
+                  ChatGPT login. It is kept in the browser&apos;s session storage,
+                  which is cleared when you close the browser (in Firefox, in
+                  local extension storage, which is never synced). It is never
+                  sent to our servers and is not synced through your browser
+                  account.
                 </p>
               </div>
 
@@ -271,11 +280,14 @@ export default function PrivacyPage() {
                   <li>plan tier</li>
                   <li>timestamps</li>
                   <li>non-sensitive diagnostic or operational metadata</li>
-                  <li>crash or error information</li>
+                  <li>error information from our own servers</li>
                 </ul>
                 <p className="mt-3" style={{ color: "var(--color-text)" }}>
                   This information helps us monitor reliability, performance,
-                  adoption of features, and service quality.
+                  adoption of features, and service quality. Usage statistics
+                  never include conversation content, chat titles, prompts, your
+                  email address or a user ID, and you can switch them off (see
+                  section 11).
                 </p>
               </div>
 
@@ -476,6 +488,10 @@ export default function PrivacyPage() {
               <li>cached platform metadata</li>
               <li>temporary extension state</li>
               <li>authentication state needed for extension features</li>
+              <li>
+                the ChatGPT session token, in session storage that is cleared
+                when you close the browser
+              </li>
             </ul>
             <p className="mt-4" style={{ color: "var(--color-text)" }}>
               Locally stored data remains on your device unless you use features
@@ -520,6 +536,12 @@ export default function PrivacyPage() {
             <p className="mt-4" style={{ color: "var(--color-text)" }}>
               In those cases, data may be sent to AI Workspace backend systems
               and/or trusted service providers described in this Privacy Policy.
+            </p>
+            <p className="mt-4" style={{ color: "var(--color-text)" }}>
+              With Local-only mode switched on (see section 10), only the
+              licence check and actions you take on your own account, such as
+              signing in, managing a subscription or contacting support, still
+              reach our servers.
             </p>
           </section>
 
@@ -728,8 +750,8 @@ export default function PrivacyPage() {
                 those platforms
               </li>
               <li>
-                error monitoring or diagnostics providers such as Sentry, if
-                enabled
+                error monitoring providers such as Sentry, for errors that occur
+                on our servers
               </li>
               <li>
                 email or communications providers used for invites,
@@ -763,9 +785,9 @@ export default function PrivacyPage() {
               className="list-disc list-inside space-y-2 mt-4"
               style={{ color: "var(--color-text-secondary)" }}
             >
-              <li>cloud sync</li>
+              <li>cloud sync (off unless you switch it on)</li>
               <li>subscription management</li>
-              <li>cross-device restore</li>
+              <li>cross-device restore through Cloud Sync</li>
               <li>referral features</li>
               <li>account-based entitlements</li>
               <li>announcements or account-targeted notices</li>
@@ -781,7 +803,38 @@ export default function PrivacyPage() {
               className="text-2xl font-bold mb-4"
               style={{ color: "var(--color-text)" }}
             >
-              10. Telemetry And Diagnostics
+              10. Local-only Mode And Local Backup
+            </h2>
+            <p style={{ color: "var(--color-text)" }}>
+              Local-only mode (Settings › Advanced › Privacy) is one persistent
+              switch that keeps your data on your device. While it is on, the
+              extension does not send usage statistics, does not use Cloud Sync,
+              and does not run the AI features that send chat or prompt text to
+              our servers (Summarize, Smart follow-up suggestions, Prompt
+              Optimizer, AI Tags, Side Chat and Tangent View summaries). It also
+              does not load deal banners, announcements, referral data or Google
+              Fonts for custom themes. Only the licence check and actions you
+              take on your own account still reach our servers. The extension
+              enforces this itself by blocking every other request to our
+              backend while the mode is on.
+            </p>
+            <p className="mt-4" style={{ color: "var(--color-text)" }}>
+              Local Backup &amp; Restore (Settings › Sync) saves your workspaces,
+              prompts, folders, tags, chat assignments, notes, highlights,
+              bookmarks and summaries to a file on your computer. The backup is
+              created and restored entirely in your browser; nothing is sent to
+              our servers. You can protect the file with a password (AES-256
+              encryption). Your conversations themselves stay in your ChatGPT
+              account and are not part of the backup.
+            </p>
+          </section>
+
+          <section>
+            <h2
+              className="text-2xl font-bold mb-4"
+              style={{ color: "var(--color-text)" }}
+            >
+              11. Telemetry And Diagnostics
             </h2>
             <p style={{ color: "var(--color-text)" }}>
               AI Workspace may collect limited telemetry and diagnostics to
@@ -819,8 +872,9 @@ export default function PrivacyPage() {
               audiences.
             </p>
             <p style={{ color: "var(--color-text)" }}>
-              If telemetry controls are available in the product, you may use
-              them to disable or limit telemetry collection.
+              You can switch usage statistics off under Settings › Advanced ›
+              Privacy › &quot;Share anonymous usage statistics&quot;. They are
+              also off while Local-only mode is on.
             </p>
           </section>
 
@@ -829,7 +883,7 @@ export default function PrivacyPage() {
               className="text-2xl font-bold mb-4"
               style={{ color: "var(--color-text)" }}
             >
-              11. Payments And Billing
+              12. Payments And Billing
             </h2>
             <p style={{ color: "var(--color-text)" }}>
               Paid features are supported through third-party payment providers.
@@ -864,7 +918,7 @@ export default function PrivacyPage() {
               className="text-2xl font-bold mb-4"
               style={{ color: "var(--color-text)" }}
             >
-              12. Referrals, Invites, And Shared Links
+              13. Referrals, Invites, And Shared Links
             </h2>
             <p style={{ color: "var(--color-text)" }}>
               If you use referral, invite, or sharing features:
@@ -895,7 +949,7 @@ export default function PrivacyPage() {
               className="text-2xl font-bold mb-4"
               style={{ color: "var(--color-text)" }}
             >
-              13. Data Retention
+              14. Data Retention
             </h2>
             <p style={{ color: "var(--color-text)" }}>
               We retain user data for as long as reasonably necessary for the
@@ -923,9 +977,13 @@ export default function PrivacyPage() {
                 accounting, and fraud-prevention purposes
               </li>
               <li>
-                telemetry and logs may be retained for product, security, and
-                operational purposes for a limited period consistent with our
-                internal retention practices
+                usage statistics are deleted automatically after 60 days, and
+                server audit logs after 90 days
+              </li>
+              <li>
+                your account record (your ChatGPT user ID, plus email address
+                and name where you provided them) is kept while your account
+                exists; you can ask us to delete it at any time
               </li>
             </ul>
           </section>
@@ -935,7 +993,7 @@ export default function PrivacyPage() {
               className="text-2xl font-bold mb-4"
               style={{ color: "var(--color-text)" }}
             >
-              14. User Choices And Controls
+              15. User Choices And Controls
             </h2>
             <p style={{ color: "var(--color-text)" }}>
               Depending on the feature, you may be able to:
@@ -949,7 +1007,16 @@ export default function PrivacyPage() {
               <li>sign out of your AI Workspace account</li>
               <li>disconnect Google sign-in or other authentication methods</li>
               <li>disable optional cloud sync</li>
-              <li>disable optional telemetry if such controls are provided</li>
+              <li>
+                switch off usage statistics (Settings › Advanced › Privacy)
+              </li>
+              <li>
+                switch on Local-only mode to keep your data on your device
+              </li>
+              <li>
+                export and restore your data with Local Backup &amp; Restore,
+                optionally protected with a password
+              </li>
               <li>
                 contact us to request deletion of account-backed or synced data,
                 subject to legal and operational constraints
@@ -962,7 +1029,7 @@ export default function PrivacyPage() {
               className="text-2xl font-bold mb-4"
               style={{ color: "var(--color-text)" }}
             >
-              15. Security
+              16. Security
             </h2>
             <p style={{ color: "var(--color-text)" }}>
               We use reasonable administrative, technical, and organizational
@@ -994,7 +1061,7 @@ export default function PrivacyPage() {
               className="text-2xl font-bold mb-4"
               style={{ color: "var(--color-text)" }}
             >
-              16. International Data Transfers
+              17. International Data Transfers
             </h2>
             <p style={{ color: "var(--color-text)" }}>
               If our service providers or infrastructure operate in multiple
@@ -1009,7 +1076,7 @@ export default function PrivacyPage() {
               className="text-2xl font-bold mb-4"
               style={{ color: "var(--color-text)" }}
             >
-              17. Children's Privacy
+              18. Children's Privacy
             </h2>
             <p style={{ color: "var(--color-text)" }}>
               AI Workspace is not intended for children under 13, or under the
@@ -1024,7 +1091,7 @@ export default function PrivacyPage() {
               className="text-2xl font-bold mb-4"
               style={{ color: "var(--color-text)" }}
             >
-              18. Changes To This Privacy Policy
+              19. Changes To This Privacy Policy
             </h2>
             <p style={{ color: "var(--color-text)" }}>
               We may update this Privacy Policy from time to time. If we make
@@ -1039,7 +1106,7 @@ export default function PrivacyPage() {
               className="text-2xl font-bold mb-4"
               style={{ color: "var(--color-text)" }}
             >
-              19. Contact
+              20. Contact
             </h2>
             <p style={{ color: "var(--color-text)" }}>
               If you have questions about this Privacy Policy or want to request
